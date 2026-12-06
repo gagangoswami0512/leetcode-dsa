@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-06T09:57:18.926Z",
+  "updatedAt": "2026-12-06T09:57:56.953Z",
   "problems": [
     {
       "frontendId": "14",
@@ -124,6 +124,26 @@
           "path": "0242-valid-anagram/0242-valid-anagram.cpp",
           "sha": "50d721b84696f29a6a367b6a3a17f71981f232dc",
           "lastSyncedAt": "2026-12-06T09:57:18.926Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "290",
+      "title": "Word Pattern",
+      "slug": "word-pattern",
+      "problemName": "0290-word-pattern",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/word-pattern/",
+      "folderPath": "0290-word-pattern/",
+      "readmePath": "0290-word-pattern/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0290-word-pattern.cpp",
+          "path": "0290-word-pattern/0290-word-pattern.cpp",
+          "sha": "ff18a16fe0cb71bb7d937937a2954537cea377e1",
+          "lastSyncedAt": "2026-12-06T09:57:56.953Z"
         }
       ]
     },
