@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-06T09:57:31.617Z",
+  "updatedAt": "2026-12-06T09:58:32.477Z",
   "problems": [
     {
       "frontendId": "20",
@@ -24,6 +24,26 @@
           "path": "0020-valid-parentheses/0020-valid-parentheses.cpp",
           "sha": "e1fb4309a58899ffc3d595c7bb84d6fa9332782d",
           "lastSyncedAt": "2026-12-06T09:52:15.468Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "71",
+      "title": "Simplify Path",
+      "slug": "simplify-path",
+      "problemName": "0071-simplify-path",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/simplify-path/",
+      "folderPath": "0071-simplify-path/",
+      "readmePath": "0071-simplify-path/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0071-simplify-path.cpp",
+          "path": "0071-simplify-path/0071-simplify-path.cpp",
+          "sha": "73d9fc42057887a295b211535a597ddcf8564621",
+          "lastSyncedAt": "2026-12-06T09:58:32.477Z"
         }
       ]
     },
