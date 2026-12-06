@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-06T19:53:26.254Z",
+  "updatedAt": "2026-12-06T19:53:34.233Z",
   "problems": [
     {
       "frontendId": "14",
@@ -223,7 +223,7 @@
           "filename": "0387-first-unique-character-in-a-string.cpp",
           "path": "0387-first-unique-character-in-a-string/0387-first-unique-character-in-a-string.cpp",
           "sha": "8530b7a15c12729fc3d5e4792c70914a088193e3",
-          "lastSyncedAt": "2026-12-06T09:52:26.646Z"
+          "lastSyncedAt": "2026-12-06T19:53:34.233Z"
         }
       ]
     },
