@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-06T09:57:05.474Z",
+  "updatedAt": "2026-12-06T09:57:45.447Z",
   "problems": [
     {
       "frontendId": "34",
@@ -64,6 +64,26 @@
           "path": "0069-sqrtx/0069-sqrtx.cpp",
           "sha": "3a352d801b9368fd6d9d1250e3a290f08ad3b5d5",
           "lastSyncedAt": "2026-12-06T09:57:05.474Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "74",
+      "title": "Search a 2D Matrix",
+      "slug": "search-a-2d-matrix",
+      "problemName": "0074-search-a-2d-matrix",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/search-a-2d-matrix/",
+      "folderPath": "0074-search-a-2d-matrix/",
+      "readmePath": "0074-search-a-2d-matrix/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0074-search-a-2d-matrix.cpp",
+          "path": "0074-search-a-2d-matrix/0074-search-a-2d-matrix.cpp",
+          "sha": "2f58af10a2ca0e7495bd682312397abe8afa9969",
+          "lastSyncedAt": "2026-12-06T09:57:45.447Z"
         }
       ]
     },
