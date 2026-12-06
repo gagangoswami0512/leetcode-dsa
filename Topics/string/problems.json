@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-06T19:50:12.244Z",
+  "updatedAt": "2026-12-06T19:50:20.390Z",
   "problems": [
     {
       "frontendId": "14",
@@ -203,7 +203,7 @@
           "filename": "0383-ransom-note.cpp",
           "path": "0383-ransom-note/0383-ransom-note.cpp",
           "sha": "20eb400ca94c308483334c68d155115edee48630",
-          "lastSyncedAt": "2026-12-06T09:47:27.142Z"
+          "lastSyncedAt": "2026-12-06T19:50:20.390Z"
         }
       ]
     },
