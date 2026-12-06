@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-06T09:56:48.206Z",
+  "updatedAt": "2026-12-06T09:57:31.617Z",
   "problems": [
     {
       "frontendId": "1",
@@ -664,6 +664,26 @@
           "path": "0713-subarray-product-less-than-k/0713-subarray-product-less-than-k.cpp",
           "sha": "ccb1ce25897976a834fb96581d5c34c8f53089b1",
           "lastSyncedAt": "2026-12-06T09:46:29.818Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "739",
+      "title": "Daily Temperatures",
+      "slug": "daily-temperatures",
+      "problemName": "0739-daily-temperatures",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/daily-temperatures/",
+      "folderPath": "0739-daily-temperatures/",
+      "readmePath": "0739-daily-temperatures/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0739-daily-temperatures.cpp",
+          "path": "0739-daily-temperatures/0739-daily-temperatures.cpp",
+          "sha": "f3492ac8e140aea1568e969d249ce19135c6216b",
+          "lastSyncedAt": "2026-12-06T09:57:31.617Z"
         }
       ]
     },
