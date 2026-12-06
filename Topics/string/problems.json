@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-06T09:52:26.646Z",
+  "updatedAt": "2026-12-06T09:52:42.161Z",
   "problems": [
     {
       "frontendId": "20",
@@ -44,6 +44,26 @@
           "path": "0049-group-anagrams/0049-group-anagrams.cpp",
           "sha": "3270afac2a2819abd3e66898b6a56a0854d004ec",
           "lastSyncedAt": "2026-12-06T09:48:35.354Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "151",
+      "title": "Reverse Words in a String",
+      "slug": "reverse-words-in-a-string",
+      "problemName": "0151-reverse-words-in-a-string",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-words-in-a-string/",
+      "folderPath": "0151-reverse-words-in-a-string/",
+      "readmePath": "0151-reverse-words-in-a-string/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0151-reverse-words-in-a-string.cpp",
+          "path": "0151-reverse-words-in-a-string/0151-reverse-words-in-a-string.cpp",
+          "sha": "96087ec10254a045679a259aec14087378881561",
+          "lastSyncedAt": "2026-12-06T09:52:42.161Z"
         }
       ]
     },
