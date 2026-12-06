@@ -5,8 +5,28 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-06T09:56:30.627Z",
+  "updatedAt": "2026-12-06T09:56:48.206Z",
   "problems": [
+    {
+      "frontendId": "48",
+      "title": "Rotate Image",
+      "slug": "rotate-image",
+      "problemName": "0048-rotate-image",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/rotate-image/",
+      "folderPath": "0048-rotate-image/",
+      "readmePath": "0048-rotate-image/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0048-rotate-image.cpp",
+          "path": "0048-rotate-image/0048-rotate-image.cpp",
+          "sha": "5d299959bc4d46c07967b9eab01cb7f6a37d3df0",
+          "lastSyncedAt": "2026-12-06T09:56:48.206Z"
+        }
+      ]
+    },
     {
       "frontendId": "54",
       "title": "Spiral Matrix",
