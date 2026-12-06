@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-06T09:53:11.074Z",
+  "updatedAt": "2026-12-06T09:53:20.916Z",
   "problems": [
     {
       "frontendId": "1",
@@ -444,6 +444,26 @@
           "path": "0852-peak-index-in-a-mountain-array/0852-peak-index-in-a-mountain-array.cpp",
           "sha": "de05ae56707b2f201fd80ef2a5c11e014efac087",
           "lastSyncedAt": "2026-12-06T09:49:12.438Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "867",
+      "title": "Transpose Matrix",
+      "slug": "transpose-matrix",
+      "problemName": "0867-transpose-matrix",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/transpose-matrix/",
+      "folderPath": "0867-transpose-matrix/",
+      "readmePath": "0867-transpose-matrix/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0867-transpose-matrix.cpp",
+          "path": "0867-transpose-matrix/0867-transpose-matrix.cpp",
+          "sha": "4967098fa85ce911ae9f80ca05c6a863888e3aad",
+          "lastSyncedAt": "2026-12-06T09:53:20.916Z"
         }
       ]
     },
