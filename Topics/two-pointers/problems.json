@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-06T12:16:06.439Z",
+  "updatedAt": "2026-12-06T18:51:41.601Z",
   "problems": [
     {
       "frontendId": "26",
@@ -204,6 +204,26 @@
           "path": "0392-is-subsequence/0392-is-subsequence.cpp",
           "sha": "c278868a0ee8cf48eec7bf24d1cbb8b5b297b401",
           "lastSyncedAt": "2026-12-06T12:16:06.439Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "876",
+      "title": "Middle of the Linked List",
+      "slug": "middle-of-the-linked-list",
+      "problemName": "0876-middle-of-the-linked-list",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/middle-of-the-linked-list/",
+      "folderPath": "0876-middle-of-the-linked-list/",
+      "readmePath": "0876-middle-of-the-linked-list/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0876-middle-of-the-linked-list.cpp",
+          "path": "0876-middle-of-the-linked-list/0876-middle-of-the-linked-list.cpp",
+          "sha": "83079c916503db557a27005ec46ec7aa72ed508e",
+          "lastSyncedAt": "2026-12-06T18:51:41.601Z"
         }
       ]
     },
