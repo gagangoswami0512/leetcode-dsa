@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-06T09:53:42.818Z",
+  "updatedAt": "2026-12-06T09:53:51.466Z",
   "problems": [
     {
       "frontendId": "1",
@@ -424,6 +424,26 @@
           "path": "0643-maximum-average-subarray-i/0643-maximum-average-subarray-i.cpp",
           "sha": "f2a8a20d82445adfc86c34d6710188ddb03865b4",
           "lastSyncedAt": "2026-12-06T09:44:53.266Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "705",
+      "title": "Design HashSet",
+      "slug": "design-hashset",
+      "problemName": "0705-design-hashset",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/design-hashset/",
+      "folderPath": "0705-design-hashset/",
+      "readmePath": "0705-design-hashset/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0705-design-hashset.cpp",
+          "path": "0705-design-hashset/0705-design-hashset.cpp",
+          "sha": "50dadf2fbd3c45626ad6266cf7626d69f8121d60",
+          "lastSyncedAt": "2026-12-06T09:53:51.466Z"
         }
       ]
     },
