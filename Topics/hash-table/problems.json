@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-06T19:50:20.390Z",
+  "updatedAt": "2026-12-06T19:51:03.963Z",
   "problems": [
     {
       "frontendId": "1",
@@ -43,7 +43,7 @@
           "filename": "0049-group-anagrams.cpp",
           "path": "0049-group-anagrams/0049-group-anagrams.cpp",
           "sha": "3270afac2a2819abd3e66898b6a56a0854d004ec",
-          "lastSyncedAt": "2026-12-06T09:48:35.354Z"
+          "lastSyncedAt": "2026-12-06T19:51:03.963Z"
         }
       ]
     },
