@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "array",
+    "name": "Array",
+    "tagId": "5"
+  },
+  "updatedAt": "2026-12-06T09:43:34.051Z",
+  "problems": [
+    {
+      "frontendId": "2215",
+      "title": "Find the Difference of Two Arrays",
+      "slug": "find-the-difference-of-two-arrays",
+      "problemName": "2215-find-the-difference-of-two-arrays",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-difference-of-two-arrays/",
+      "folderPath": "2215-find-the-difference-of-two-arrays/",
+      "readmePath": "2215-find-the-difference-of-two-arrays/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2215-find-the-difference-of-two-arrays.cpp",
+          "path": "2215-find-the-difference-of-two-arrays/2215-find-the-difference-of-two-arrays.cpp",
+          "sha": "60ff250dce6664a9295e645cd54041f67ec9f75b",
+          "lastSyncedAt": "2026-12-06T09:43:34.051Z"
+        }
+      ]
+    }
+  ]
+}
