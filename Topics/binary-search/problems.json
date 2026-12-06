@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-06T19:51:46.670Z",
+  "updatedAt": "2026-12-06T19:51:51.729Z",
   "problems": [
     {
       "frontendId": "34",
@@ -23,7 +23,7 @@
           "filename": "0034-find-first-and-last-position-of-element-in-sorted-array.cpp",
           "path": "0034-find-first-and-last-position-of-element-in-sorted-array/0034-find-first-and-last-position-of-element-in-sorted-array.cpp",
           "sha": "7c132bda5388e7365ba4bc47eaf794fa0ff35ca7",
-          "lastSyncedAt": "2026-12-06T09:49:44.627Z"
+          "lastSyncedAt": "2026-12-06T19:51:51.729Z"
         }
       ]
     },
