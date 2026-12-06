@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-06T09:53:31.812Z",
+  "updatedAt": "2026-12-06T09:53:51.466Z",
   "problems": [
     {
       "frontendId": "1",
@@ -264,6 +264,26 @@
           "path": "0560-subarray-sum-equals-k/0560-subarray-sum-equals-k.cpp",
           "sha": "ed3e47dd482b7f0c2eddaef41e05ebef8c5db639",
           "lastSyncedAt": "2026-12-06T09:46:43.837Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "705",
+      "title": "Design HashSet",
+      "slug": "design-hashset",
+      "problemName": "0705-design-hashset",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/design-hashset/",
+      "folderPath": "0705-design-hashset/",
+      "readmePath": "0705-design-hashset/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0705-design-hashset.cpp",
+          "path": "0705-design-hashset/0705-design-hashset.cpp",
+          "sha": "50dadf2fbd3c45626ad6266cf7626d69f8121d60",
+          "lastSyncedAt": "2026-12-06T09:53:51.466Z"
         }
       ]
     },
