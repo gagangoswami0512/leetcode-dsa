@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-06T19:51:56.402Z",
+  "updatedAt": "2026-12-06T19:52:27.944Z",
   "problems": [
     {
       "frontendId": "49",
@@ -143,7 +143,7 @@
           "filename": "0268-missing-number.cpp",
           "path": "0268-missing-number/0268-missing-number.cpp",
           "sha": "44db607fbf05c3e95d25de3c8e70f5c1b0a3f331",
-          "lastSyncedAt": "2026-12-06T09:50:42.821Z"
+          "lastSyncedAt": "2026-12-06T19:52:27.944Z"
         }
       ]
     },
