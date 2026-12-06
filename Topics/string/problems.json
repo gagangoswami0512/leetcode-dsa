@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-06T09:45:33.502Z",
+  "updatedAt": "2026-12-06T09:46:54.859Z",
   "problems": [
     {
       "frontendId": "392",
@@ -24,6 +24,26 @@
           "path": "0392-is-subsequence/0392-is-subsequence.cpp",
           "sha": "c278868a0ee8cf48eec7bf24d1cbb8b5b297b401",
           "lastSyncedAt": "2026-12-06T09:43:52.841Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "451",
+      "title": "Sort Characters By Frequency",
+      "slug": "sort-characters-by-frequency",
+      "problemName": "0451-sort-characters-by-frequency",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-characters-by-frequency/",
+      "folderPath": "0451-sort-characters-by-frequency/",
+      "readmePath": "0451-sort-characters-by-frequency/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0451-sort-characters-by-frequency.cpp",
+          "path": "0451-sort-characters-by-frequency/0451-sort-characters-by-frequency.cpp",
+          "sha": "02369b6bde117a69135bb962612a1eb5629645a7",
+          "lastSyncedAt": "2026-12-06T09:46:54.859Z"
         }
       ]
     },
