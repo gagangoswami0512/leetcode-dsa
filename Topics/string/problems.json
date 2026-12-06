@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-06T09:43:23.389Z",
+  "updatedAt": "2026-12-06T09:43:46.850Z",
   "problems": [
     {
       "frontendId": "3561",
@@ -44,6 +44,26 @@
           "path": "3884-first-matching-character-from-both-ends/3884-first-matching-character-from-both-ends.cpp",
           "sha": "0b356586fbe9ed840ed0a458fb3be2eb73c2b5a7",
           "lastSyncedAt": "2026-12-06T09:43:23.389Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3931",
+      "title": "Check Adjacent Digit Differences",
+      "slug": "check-adjacent-digit-differences",
+      "problemName": "3931-check-adjacent-digit-differences",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-adjacent-digit-differences/",
+      "folderPath": "3931-check-adjacent-digit-differences/",
+      "readmePath": "3931-check-adjacent-digit-differences/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3931-check-adjacent-digit-differences.cpp",
+          "path": "3931-check-adjacent-digit-differences/3931-check-adjacent-digit-differences.cpp",
+          "sha": "1a25b1db04a85e122dd3dbe665432bd8290cc384",
+          "lastSyncedAt": "2026-12-06T09:43:46.850Z"
         }
       ]
     }
