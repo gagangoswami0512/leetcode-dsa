@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "matrix",
+    "name": "Matrix",
+    "tagId": "61053"
+  },
+  "updatedAt": "2026-12-06T09:51:14.470Z",
+  "problems": [
+    {
+      "frontendId": "2965",
+      "title": "Find Missing and Repeated Values",
+      "slug": "find-missing-and-repeated-values",
+      "problemName": "2965-find-missing-and-repeated-values",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-missing-and-repeated-values/",
+      "folderPath": "2965-find-missing-and-repeated-values/",
+      "readmePath": "2965-find-missing-and-repeated-values/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2965-find-missing-and-repeated-values.cpp",
+          "path": "2965-find-missing-and-repeated-values/2965-find-missing-and-repeated-values.cpp",
+          "sha": "647bff6422bfef1cb7db471f7cbbd85641d4e1f1",
+          "lastSyncedAt": "2026-12-06T09:51:14.470Z"
+        }
+      ]
+    }
+  ]
+}
