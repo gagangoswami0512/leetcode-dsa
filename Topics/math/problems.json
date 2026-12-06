@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-06T09:54:21.384Z",
+  "updatedAt": "2026-12-06T09:54:40.261Z",
   "problems": [
     {
       "frontendId": "9",
@@ -24,6 +24,26 @@
           "path": "0009-palindrome-number/0009-palindrome-number.cpp",
           "sha": "0403e4697d58d7b7f94563fcd6f7891b37b6893e",
           "lastSyncedAt": "2026-12-06T09:54:21.384Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "189",
+      "title": "Rotate Array",
+      "slug": "rotate-array",
+      "problemName": "0189-rotate-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/rotate-array/",
+      "folderPath": "0189-rotate-array/",
+      "readmePath": "0189-rotate-array/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0189-rotate-array.cpp",
+          "path": "0189-rotate-array/0189-rotate-array.cpp",
+          "sha": "a7609cd0166c8b664ed2401192b3ed92396f2d16",
+          "lastSyncedAt": "2026-12-06T09:54:40.261Z"
         }
       ]
     },
