@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-06T09:52:26.646Z",
+  "updatedAt": "2026-12-06T09:53:01.969Z",
   "problems": [
     {
       "frontendId": "1",
@@ -244,6 +244,26 @@
           "path": "0560-subarray-sum-equals-k/0560-subarray-sum-equals-k.cpp",
           "sha": "ed3e47dd482b7f0c2eddaef41e05ebef8c5db639",
           "lastSyncedAt": "2026-12-06T09:46:43.837Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1207",
+      "title": "Unique Number of Occurrences",
+      "slug": "unique-number-of-occurrences",
+      "problemName": "1207-unique-number-of-occurrences",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/unique-number-of-occurrences/",
+      "folderPath": "1207-unique-number-of-occurrences/",
+      "readmePath": "1207-unique-number-of-occurrences/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1207-unique-number-of-occurrences.cpp",
+          "path": "1207-unique-number-of-occurrences/1207-unique-number-of-occurrences.cpp",
+          "sha": "06d55332b52793c707197f780b010fa40a994362",
+          "lastSyncedAt": "2026-12-06T09:53:01.969Z"
         }
       ]
     },
