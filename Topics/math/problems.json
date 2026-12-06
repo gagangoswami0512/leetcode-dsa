@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-06T09:46:09.713Z",
+  "updatedAt": "2026-12-06T09:48:06.357Z",
   "problems": [
     {
       "frontendId": "628",
@@ -24,6 +24,26 @@
           "path": "0628-maximum-product-of-three-numbers/0628-maximum-product-of-three-numbers.cpp",
           "sha": "a39bc926647e741c0948ffd4bb23152f8638a882",
           "lastSyncedAt": "2026-12-06T09:46:09.713Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "973",
+      "title": "K Closest Points to Origin",
+      "slug": "k-closest-points-to-origin",
+      "problemName": "0973-k-closest-points-to-origin",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/k-closest-points-to-origin/",
+      "folderPath": "0973-k-closest-points-to-origin/",
+      "readmePath": "0973-k-closest-points-to-origin/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0973-k-closest-points-to-origin.cpp",
+          "path": "0973-k-closest-points-to-origin/0973-k-closest-points-to-origin.cpp",
+          "sha": "4c340eb1f719f75f4b896313e25ca1459b9d4ab5",
+          "lastSyncedAt": "2026-12-06T09:48:06.357Z"
         }
       ]
     }
