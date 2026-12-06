@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-06T09:51:47.760Z",
+  "updatedAt": "2026-12-06T09:51:54.088Z",
   "problems": [
     {
       "frontendId": "49",
@@ -184,6 +184,26 @@
           "path": "1456-maximum-number-of-vowels-in-a-substring-of-given-length/1456-maximum-number-of-vowels-in-a-substring-of-given-length.cpp",
           "sha": "cc873d751e3ae4fddf39e5b95ce61e283a8ce7f2",
           "lastSyncedAt": "2026-12-06T09:44:45.107Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2315",
+      "title": "Count Asterisks",
+      "slug": "count-asterisks",
+      "problemName": "2315-count-asterisks",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-asterisks/",
+      "folderPath": "2315-count-asterisks/",
+      "readmePath": "2315-count-asterisks/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2315-count-asterisks.cpp",
+          "path": "2315-count-asterisks/2315-count-asterisks.cpp",
+          "sha": "5ae8e4299b9fb3d3ca9bee9710528bc1919d7819",
+          "lastSyncedAt": "2026-12-06T09:51:54.088Z"
         }
       ]
     },
