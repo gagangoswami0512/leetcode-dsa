@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-06T09:52:51.851Z",
+  "updatedAt": "2026-12-06T09:53:01.969Z",
   "problems": [
     {
       "frontendId": "1",
@@ -484,6 +484,26 @@
           "path": "1046-last-stone-weight/1046-last-stone-weight.cpp",
           "sha": "a9e7d2ab1cf49b8d299121d43f075c661eeb3614",
           "lastSyncedAt": "2026-12-06T09:47:36.394Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1207",
+      "title": "Unique Number of Occurrences",
+      "slug": "unique-number-of-occurrences",
+      "problemName": "1207-unique-number-of-occurrences",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/unique-number-of-occurrences/",
+      "folderPath": "1207-unique-number-of-occurrences/",
+      "readmePath": "1207-unique-number-of-occurrences/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1207-unique-number-of-occurrences.cpp",
+          "path": "1207-unique-number-of-occurrences/1207-unique-number-of-occurrences.cpp",
+          "sha": "06d55332b52793c707197f780b010fa40a994362",
+          "lastSyncedAt": "2026-12-06T09:53:01.969Z"
         }
       ]
     },
