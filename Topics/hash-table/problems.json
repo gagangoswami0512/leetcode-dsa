@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-06T19:49:17.579Z",
+  "updatedAt": "2026-12-06T19:49:49.214Z",
   "problems": [
     {
       "frontendId": "1",
@@ -363,7 +363,7 @@
           "filename": "0560-subarray-sum-equals-k.cpp",
           "path": "0560-subarray-sum-equals-k/0560-subarray-sum-equals-k.cpp",
           "sha": "ed3e47dd482b7f0c2eddaef41e05ebef8c5db639",
-          "lastSyncedAt": "2026-12-06T12:17:58.276Z"
+          "lastSyncedAt": "2026-12-06T19:49:49.214Z"
         }
       ]
     },
