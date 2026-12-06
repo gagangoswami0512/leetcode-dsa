@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-06T09:56:59.419Z",
+  "updatedAt": "2026-12-06T09:57:05.474Z",
   "problems": [
     {
       "frontendId": "9",
@@ -44,6 +44,26 @@
           "path": "0048-rotate-image/0048-rotate-image.cpp",
           "sha": "5d299959bc4d46c07967b9eab01cb7f6a37d3df0",
           "lastSyncedAt": "2026-12-06T09:56:48.206Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "69",
+      "title": "Sqrt(x)",
+      "slug": "sqrtx",
+      "problemName": "0069-sqrtx",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sqrtx/",
+      "folderPath": "0069-sqrtx/",
+      "readmePath": "0069-sqrtx/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0069-sqrtx.cpp",
+          "path": "0069-sqrtx/0069-sqrtx.cpp",
+          "sha": "3a352d801b9368fd6d9d1250e3a290f08ad3b5d5",
+          "lastSyncedAt": "2026-12-06T09:57:05.474Z"
         }
       ]
     },
