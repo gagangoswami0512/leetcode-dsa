@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-06T09:50:59.709Z",
+  "updatedAt": "2026-12-06T09:55:11.323Z",
   "problems": [
     {
       "frontendId": "34",
@@ -44,6 +44,26 @@
           "path": "0035-search-insert-position/0035-search-insert-position.cpp",
           "sha": "704e65b7943bf05e385ec0ce270734f14b4d95d5",
           "lastSyncedAt": "2026-12-06T09:49:35.977Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "167",
+      "title": "Two Sum II - Input Array Is Sorted",
+      "slug": "two-sum-ii-input-array-is-sorted",
+      "problemName": "0167-two-sum-ii-input-array-is-sorted",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/",
+      "folderPath": "0167-two-sum-ii-input-array-is-sorted/",
+      "readmePath": "0167-two-sum-ii-input-array-is-sorted/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0167-two-sum-ii-input-array-is-sorted.cpp",
+          "path": "0167-two-sum-ii-input-array-is-sorted/0167-two-sum-ii-input-array-is-sorted.cpp",
+          "sha": "bf4003175ad787a7a28a66c857d339406ff91626",
+          "lastSyncedAt": "2026-12-06T09:55:11.323Z"
         }
       ]
     },
