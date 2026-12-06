@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-06T18:51:41.601Z",
+  "updatedAt": "2026-12-06T18:59:50.270Z",
   "problems": [
     {
       "frontendId": "705",
@@ -43,7 +43,7 @@
           "filename": "0876-middle-of-the-linked-list.cpp",
           "path": "0876-middle-of-the-linked-list/0876-middle-of-the-linked-list.cpp",
           "sha": "83079c916503db557a27005ec46ec7aa72ed508e",
-          "lastSyncedAt": "2026-12-06T18:51:41.601Z"
+          "lastSyncedAt": "2026-12-06T18:59:50.270Z"
         }
       ]
     }
