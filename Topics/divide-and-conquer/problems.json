@@ -5,7 +5,7 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-12-06T09:45:19.578Z",
+  "updatedAt": "2026-12-06T09:47:46.032Z",
   "problems": [
     {
       "frontendId": "53",
@@ -24,6 +24,26 @@
           "path": "0053-maximum-subarray/0053-maximum-subarray.cpp",
           "sha": "1105a382c91836213c5152289c86d66a11de52b8",
           "lastSyncedAt": "2026-12-06T09:45:19.578Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "215",
+      "title": "Kth Largest Element in an Array",
+      "slug": "kth-largest-element-in-an-array",
+      "problemName": "0215-kth-largest-element-in-an-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/kth-largest-element-in-an-array/",
+      "folderPath": "0215-kth-largest-element-in-an-array/",
+      "readmePath": "0215-kth-largest-element-in-an-array/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0215-kth-largest-element-in-an-array.cpp",
+          "path": "0215-kth-largest-element-in-an-array/0215-kth-largest-element-in-an-array.cpp",
+          "sha": "9c28477423f4bf68cbb7dcdf1332be00552aa74f",
+          "lastSyncedAt": "2026-12-06T09:47:46.032Z"
         }
       ]
     }
