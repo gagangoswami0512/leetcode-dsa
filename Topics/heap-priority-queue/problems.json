@@ -5,7 +5,7 @@
     "name": "Heap (Priority Queue)",
     "tagId": "61050"
   },
-  "updatedAt": "2026-12-06T19:50:33.180Z",
+  "updatedAt": "2026-12-06T19:50:45.474Z",
   "problems": [
     {
       "frontendId": "215",
@@ -103,7 +103,7 @@
           "filename": "0973-k-closest-points-to-origin.cpp",
           "path": "0973-k-closest-points-to-origin/0973-k-closest-points-to-origin.cpp",
           "sha": "4c340eb1f719f75f4b896313e25ca1459b9d4ab5",
-          "lastSyncedAt": "2026-12-06T09:48:06.357Z"
+          "lastSyncedAt": "2026-12-06T19:50:45.474Z"
         }
       ]
     },
