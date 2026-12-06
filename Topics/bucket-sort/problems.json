@@ -5,8 +5,28 @@
     "name": "Bucket Sort",
     "tagId": "61060"
   },
-  "updatedAt": "2026-12-06T09:46:54.859Z",
+  "updatedAt": "2026-12-06T09:48:50.474Z",
   "problems": [
+    {
+      "frontendId": "347",
+      "title": "Top K Frequent Elements",
+      "slug": "top-k-frequent-elements",
+      "problemName": "0347-top-k-frequent-elements",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/top-k-frequent-elements/",
+      "folderPath": "0347-top-k-frequent-elements/",
+      "readmePath": "0347-top-k-frequent-elements/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0347-top-k-frequent-elements.cpp",
+          "path": "0347-top-k-frequent-elements/0347-top-k-frequent-elements.cpp",
+          "sha": "b859e64d2d59c165705d9aa9466ca695de85ce59",
+          "lastSyncedAt": "2026-12-06T09:48:50.474Z"
+        }
+      ]
+    },
     {
       "frontendId": "451",
       "title": "Sort Characters By Frequency",
