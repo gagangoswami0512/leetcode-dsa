@@ -5,8 +5,28 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-06T09:51:14.470Z",
+  "updatedAt": "2026-12-06T09:52:51.851Z",
   "problems": [
+    {
+      "frontendId": "766",
+      "title": "Toeplitz Matrix",
+      "slug": "toeplitz-matrix",
+      "problemName": "0766-toeplitz-matrix",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/toeplitz-matrix/",
+      "folderPath": "0766-toeplitz-matrix/",
+      "readmePath": "0766-toeplitz-matrix/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0766-toeplitz-matrix.cpp",
+          "path": "0766-toeplitz-matrix/0766-toeplitz-matrix.cpp",
+          "sha": "30a6561b09d2027165a2274f1d3bc0d84da19d2f",
+          "lastSyncedAt": "2026-12-06T09:52:51.851Z"
+        }
+      ]
+    },
     {
       "frontendId": "2965",
       "title": "Find Missing and Repeated Values",
