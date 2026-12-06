@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-06T12:16:27.629Z",
+  "updatedAt": "2026-12-06T12:16:43.858Z",
   "problems": [
     {
       "frontendId": "1",
@@ -663,7 +663,7 @@
           "filename": "0643-maximum-average-subarray-i.cpp",
           "path": "0643-maximum-average-subarray-i/0643-maximum-average-subarray-i.cpp",
           "sha": "f2a8a20d82445adfc86c34d6710188ddb03865b4",
-          "lastSyncedAt": "2026-12-06T09:44:53.266Z"
+          "lastSyncedAt": "2026-12-06T12:16:43.858Z"
         }
       ]
     },
