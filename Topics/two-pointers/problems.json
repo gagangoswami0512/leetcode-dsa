@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-06T09:50:59.709Z",
+  "updatedAt": "2026-12-06T09:51:29.677Z",
   "problems": [
     {
       "frontendId": "202",
@@ -24,6 +24,26 @@
           "path": "0202-happy-number/0202-happy-number.cpp",
           "sha": "1a411e45c684a098b6cda689d6c04da109e80c48",
           "lastSyncedAt": "2026-12-06T09:50:03.690Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "345",
+      "title": "Reverse Vowels of a String",
+      "slug": "reverse-vowels-of-a-string",
+      "problemName": "0345-reverse-vowels-of-a-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-vowels-of-a-string/",
+      "folderPath": "0345-reverse-vowels-of-a-string/",
+      "readmePath": "0345-reverse-vowels-of-a-string/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0345-reverse-vowels-of-a-string.cpp",
+          "path": "0345-reverse-vowels-of-a-string/0345-reverse-vowels-of-a-string.cpp",
+          "sha": "d65fe9fdce647c907c48353cdc4b2a201d218d87",
+          "lastSyncedAt": "2026-12-06T09:51:29.677Z"
         }
       ]
     },
