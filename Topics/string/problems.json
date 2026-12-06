@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-06T09:51:39.571Z",
+  "updatedAt": "2026-12-06T09:51:47.760Z",
   "problems": [
     {
       "frontendId": "49",
@@ -104,6 +104,26 @@
           "path": "0409-longest-palindrome/0409-longest-palindrome.cpp",
           "sha": "858cf29bd8d489888115afaccc350ed00241a31e",
           "lastSyncedAt": "2026-12-06T09:47:16.372Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "434",
+      "title": "Number of Segments in a String",
+      "slug": "number-of-segments-in-a-string",
+      "problemName": "0434-number-of-segments-in-a-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-segments-in-a-string/",
+      "folderPath": "0434-number-of-segments-in-a-string/",
+      "readmePath": "0434-number-of-segments-in-a-string/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0434-number-of-segments-in-a-string.cpp",
+          "path": "0434-number-of-segments-in-a-string/0434-number-of-segments-in-a-string.cpp",
+          "sha": "3958b432b43eb125428d9a33ae3ee296b7f04b37",
+          "lastSyncedAt": "2026-12-06T09:51:47.760Z"
         }
       ]
     },
