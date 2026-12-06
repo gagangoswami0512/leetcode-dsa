@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-06T09:58:20.863Z",
+  "updatedAt": "2026-12-06T09:58:32.477Z",
   "problems": [
     {
       "frontendId": "14",
@@ -64,6 +64,26 @@
           "path": "0049-group-anagrams/0049-group-anagrams.cpp",
           "sha": "3270afac2a2819abd3e66898b6a56a0854d004ec",
           "lastSyncedAt": "2026-12-06T09:48:35.354Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "71",
+      "title": "Simplify Path",
+      "slug": "simplify-path",
+      "problemName": "0071-simplify-path",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/simplify-path/",
+      "folderPath": "0071-simplify-path/",
+      "readmePath": "0071-simplify-path/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0071-simplify-path.cpp",
+          "path": "0071-simplify-path/0071-simplify-path.cpp",
+          "sha": "73d9fc42057887a295b211535a597ddcf8564621",
+          "lastSyncedAt": "2026-12-06T09:58:32.477Z"
         }
       ]
     },
