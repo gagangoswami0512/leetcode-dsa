@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-06T09:44:45.107Z",
+  "updatedAt": "2026-12-06T09:45:33.502Z",
   "problems": [
     {
       "frontendId": "392",
@@ -44,6 +44,26 @@
           "path": "1456-maximum-number-of-vowels-in-a-substring-of-given-length/1456-maximum-number-of-vowels-in-a-substring-of-given-length.cpp",
           "sha": "cc873d751e3ae4fddf39e5b95ce61e283a8ce7f2",
           "lastSyncedAt": "2026-12-06T09:44:45.107Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2418",
+      "title": "Sort the People",
+      "slug": "sort-the-people",
+      "problemName": "2418-sort-the-people",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-the-people/",
+      "folderPath": "2418-sort-the-people/",
+      "readmePath": "2418-sort-the-people/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2418-sort-the-people.cpp",
+          "path": "2418-sort-the-people/2418-sort-the-people.cpp",
+          "sha": "a4800c14a6ad3f47ea812d4174fdb62d2aa0080e",
+          "lastSyncedAt": "2026-12-06T09:45:33.502Z"
         }
       ]
     },
