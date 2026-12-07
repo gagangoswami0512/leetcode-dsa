@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-12-07T12:57:48.523Z",
+  "updatedAt": "2026-12-07T13:00:06.463Z",
   "problems": [
     {
       "frontendId": "122",
@@ -43,7 +43,7 @@
           "filename": "0409-longest-palindrome.cpp",
           "path": "0409-longest-palindrome/0409-longest-palindrome.cpp",
           "sha": "858cf29bd8d489888115afaccc350ed00241a31e",
-          "lastSyncedAt": "2026-12-06T19:50:12.244Z"
+          "lastSyncedAt": "2026-12-07T13:00:06.463Z"
         }
       ]
     }
