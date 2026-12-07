@@ -5,7 +5,7 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-12-06T19:51:14.354Z",
+  "updatedAt": "2026-12-07T12:58:40.724Z",
   "problems": [
     {
       "frontendId": "53",
@@ -23,7 +23,7 @@
           "filename": "0053-maximum-subarray.cpp",
           "path": "0053-maximum-subarray/0053-maximum-subarray.cpp",
           "sha": "1105a382c91836213c5152289c86d66a11de52b8",
-          "lastSyncedAt": "2026-12-06T19:48:50.250Z"
+          "lastSyncedAt": "2026-12-07T12:58:40.724Z"
         }
       ]
     },
