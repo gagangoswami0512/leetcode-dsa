@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-09T05:35:14.674Z",
+  "updatedAt": "2026-12-09T05:35:39.960Z",
   "problems": [
     {
       "frontendId": "20",
@@ -124,6 +124,26 @@
           "path": "0394-decode-string/0394-decode-string.cpp",
           "sha": "a79ac600d952a0e522bc134f3ecf03edae3d71d6",
           "lastSyncedAt": "2026-12-09T05:30:58.341Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "682",
+      "title": "Baseball Game",
+      "slug": "baseball-game",
+      "problemName": "0682-baseball-game",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/baseball-game/",
+      "folderPath": "0682-baseball-game/",
+      "readmePath": "0682-baseball-game/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0682-baseball-game.cpp",
+          "path": "0682-baseball-game/0682-baseball-game.cpp",
+          "sha": "3f4500f03ab603d84705530b4552343888fb2031",
+          "lastSyncedAt": "2026-12-09T05:35:39.960Z"
         }
       ]
     },
