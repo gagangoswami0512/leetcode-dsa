@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-09T05:35:14.674Z",
+  "updatedAt": "2026-12-09T05:36:13.729Z",
   "problems": [
     {
       "frontendId": "14",
@@ -324,6 +324,26 @@
           "path": "0451-sort-characters-by-frequency/0451-sort-characters-by-frequency.cpp",
           "sha": "02369b6bde117a69135bb962612a1eb5629645a7",
           "lastSyncedAt": "2026-12-09T05:20:27.853Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "551",
+      "title": "Student Attendance Record I",
+      "slug": "student-attendance-record-i",
+      "problemName": "0551-student-attendance-record-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/student-attendance-record-i/",
+      "folderPath": "0551-student-attendance-record-i/",
+      "readmePath": "0551-student-attendance-record-i/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0551-student-attendance-record-i.cpp",
+          "path": "0551-student-attendance-record-i/0551-student-attendance-record-i.cpp",
+          "sha": "80202268467f0fd3f7e05aef68536288859c6051",
+          "lastSyncedAt": "2026-12-09T05:36:13.729Z"
         }
       ]
     },
