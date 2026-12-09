@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-09T05:42:02.308Z",
+  "updatedAt": "2026-12-09T05:42:22.302Z",
   "problems": [
     {
       "frontendId": "9",
@@ -284,6 +284,26 @@
           "path": "1512-number-of-good-pairs/1512-number-of-good-pairs.cpp",
           "sha": "f42a89ac3a26675896b83b9be735784bf5641d8e",
           "lastSyncedAt": "2026-12-09T05:37:41.572Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2235",
+      "title": "Add Two Integers",
+      "slug": "add-two-integers",
+      "problemName": "2235-add-two-integers",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/add-two-integers/",
+      "folderPath": "2235-add-two-integers/",
+      "readmePath": "2235-add-two-integers/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2235-add-two-integers.cpp",
+          "path": "2235-add-two-integers/2235-add-two-integers.cpp",
+          "sha": "cda7e7603edf6c6664289e1dd27009557e459467",
+          "lastSyncedAt": "2026-12-09T05:42:22.302Z"
         }
       ]
     },
