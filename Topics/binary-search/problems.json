@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-09T05:28:47.867Z",
+  "updatedAt": "2026-12-09T18:57:26.969Z",
   "problems": [
     {
       "frontendId": "34",
@@ -244,6 +244,26 @@
           "path": "0852-peak-index-in-a-mountain-array/0852-peak-index-in-a-mountain-array.cpp",
           "sha": "de05ae56707b2f201fd80ef2a5c11e014efac087",
           "lastSyncedAt": "2026-12-09T05:22:11.035Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1004",
+      "title": "Max Consecutive Ones III",
+      "slug": "max-consecutive-ones-iii",
+      "problemName": "1004-max-consecutive-ones-iii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/max-consecutive-ones-iii/",
+      "folderPath": "1004-max-consecutive-ones-iii/",
+      "readmePath": "1004-max-consecutive-ones-iii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1004-max-consecutive-ones-iii.cpp",
+          "path": "1004-max-consecutive-ones-iii/1004-max-consecutive-ones-iii.cpp",
+          "sha": "056d402d1261aba5f4a329f3c97f60e7677c597f",
+          "lastSyncedAt": "2026-12-09T18:57:26.969Z"
         }
       ]
     },
