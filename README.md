@@ -6,7 +6,7 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 131 | 90 | 41 | 0 |
+| 132 | 91 | 41 | 0 |
 
 ## Activity
 
@@ -29,7 +29,7 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 | 2026-12-06 | 1 |
 | 2026-12-07 | 2 |
 | 2026-12-08 | 1 |
-| 2026-12-10 | 1 |
+| 2026-12-10 | 2 |
 
 ## Top Tags
 
@@ -40,7 +40,7 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 | Hash Table | 34 | 26% |
 | Math | 24 | 18% |
 | Two Pointers | 21 | 16% |
-| Sorting | 19 | 15% |
+| Sorting | 19 | 14% |
 | Binary Search | 14 | 11% |
 | Stack | 13 | 10% |
 | Matrix | 11 | 8% |
@@ -73,7 +73,7 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 | [Hash Table](Topics/hash-table/) | 34 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 6 |
 | [K-D Tree](Topics/k-d-tree/) | 1 |
-| [Linked List](Topics/linked-list/) | 3 |
+| [Linked List](Topics/linked-list/) | 4 |
 | [Math](Topics/math/) | 24 |
 | [Matrix](Topics/matrix/) | 10 |
 | [Minimax](Topics/minimax-algorithm/) | 1 |
@@ -85,7 +85,7 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 | [Queue](Topics/queue/) | 3 |
 | [Quickselect](Topics/quickselect/) | 3 |
 | [Quicksort](Topics/quicksort/) | 1 |
-| [Recursion](Topics/recursion/) | 2 |
+| [Recursion](Topics/recursion/) | 3 |
 | [Sieve Theory](Topics/sieve-theory/) | 1 |
 | [Simulation](Topics/simulation/) | 11 |
 | [Sliding Window](Topics/sliding-window/) | 6 |
