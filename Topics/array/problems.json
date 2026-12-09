@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-09T05:26:25.482Z",
+  "updatedAt": "2026-12-09T05:26:41.508Z",
   "problems": [
     {
       "frontendId": "1",
@@ -383,7 +383,7 @@
           "filename": "0167-two-sum-ii-input-array-is-sorted.cpp",
           "path": "0167-two-sum-ii-input-array-is-sorted/0167-two-sum-ii-input-array-is-sorted.cpp",
           "sha": "bf4003175ad787a7a28a66c857d339406ff91626",
-          "lastSyncedAt": "2026-12-06T09:55:11.323Z"
+          "lastSyncedAt": "2026-12-09T05:26:41.508Z"
         }
       ]
     },
