@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-09T05:17:34.379Z",
+  "updatedAt": "2026-12-09T05:17:46.082Z",
   "problems": [
     {
       "frontendId": "14",
@@ -443,7 +443,7 @@
           "filename": "3884-first-matching-character-from-both-ends.cpp",
           "path": "3884-first-matching-character-from-both-ends/3884-first-matching-character-from-both-ends.cpp",
           "sha": "0b356586fbe9ed840ed0a458fb3be2eb73c2b5a7",
-          "lastSyncedAt": "2026-12-07T12:57:24.288Z"
+          "lastSyncedAt": "2026-12-09T05:17:46.082Z"
         }
       ]
     },
