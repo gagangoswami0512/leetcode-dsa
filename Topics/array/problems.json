@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-09T05:26:06.154Z",
+  "updatedAt": "2026-12-09T05:26:17.148Z",
   "problems": [
     {
       "frontendId": "1",
@@ -423,7 +423,7 @@
           "filename": "0189-rotate-array.cpp",
           "path": "0189-rotate-array/0189-rotate-array.cpp",
           "sha": "a7609cd0166c8b664ed2401192b3ed92396f2d16",
-          "lastSyncedAt": "2026-12-06T09:54:40.261Z"
+          "lastSyncedAt": "2026-12-09T05:26:17.148Z"
         }
       ]
     },
