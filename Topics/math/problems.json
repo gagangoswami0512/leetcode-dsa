@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-09T05:38:40.914Z",
+  "updatedAt": "2026-12-09T05:38:51.712Z",
   "problems": [
     {
       "frontendId": "9",
@@ -224,6 +224,26 @@
           "path": "1512-number-of-good-pairs/1512-number-of-good-pairs.cpp",
           "sha": "f42a89ac3a26675896b83b9be735784bf5641d8e",
           "lastSyncedAt": "2026-12-09T05:37:41.572Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2544",
+      "title": "Alternating Digit Sum",
+      "slug": "alternating-digit-sum",
+      "problemName": "2544-alternating-digit-sum",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/alternating-digit-sum/",
+      "folderPath": "2544-alternating-digit-sum/",
+      "readmePath": "2544-alternating-digit-sum/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2544-alternating-digit-sum.cpp",
+          "path": "2544-alternating-digit-sum/2544-alternating-digit-sum.cpp",
+          "sha": "dd4b88bfeb040b6388e5b2f6c2414311ce0b4923",
+          "lastSyncedAt": "2026-12-09T05:38:51.712Z"
         }
       ]
     },
