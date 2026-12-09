@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-09T05:40:20.334Z",
+  "updatedAt": "2026-12-09T05:40:33.486Z",
   "problems": [
     {
       "frontendId": "1",
@@ -584,6 +584,26 @@
           "path": "2215-find-the-difference-of-two-arrays/2215-find-the-difference-of-two-arrays.cpp",
           "sha": "60ff250dce6664a9295e645cd54041f67ec9f75b",
           "lastSyncedAt": "2026-12-09T05:17:50.893Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2309",
+      "title": "Greatest English Letter in Upper and Lower Case",
+      "slug": "greatest-english-letter-in-upper-and-lower-case",
+      "problemName": "2309-greatest-english-letter-in-upper-and-lower-case",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/greatest-english-letter-in-upper-and-lower-case/",
+      "folderPath": "2309-greatest-english-letter-in-upper-and-lower-case/",
+      "readmePath": "2309-greatest-english-letter-in-upper-and-lower-case/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2309-greatest-english-letter-in-upper-and-lower-case.cpp",
+          "path": "2309-greatest-english-letter-in-upper-and-lower-case/2309-greatest-english-letter-in-upper-and-lower-case.cpp",
+          "sha": "2529621b660250f47bc0862fcb159e6c149e68b4",
+          "lastSyncedAt": "2026-12-09T05:40:33.486Z"
         }
       ]
     },
