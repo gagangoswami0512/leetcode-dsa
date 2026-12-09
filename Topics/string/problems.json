@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-09T05:29:07.890Z",
+  "updatedAt": "2026-12-09T05:30:58.341Z",
   "problems": [
     {
       "frontendId": "14",
@@ -244,6 +244,26 @@
           "path": "0392-is-subsequence/0392-is-subsequence.cpp",
           "sha": "c278868a0ee8cf48eec7bf24d1cbb8b5b297b401",
           "lastSyncedAt": "2026-12-09T05:18:01.795Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "394",
+      "title": "Decode String",
+      "slug": "decode-string",
+      "problemName": "0394-decode-string",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/decode-string/",
+      "folderPath": "0394-decode-string/",
+      "readmePath": "0394-decode-string/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0394-decode-string.cpp",
+          "path": "0394-decode-string/0394-decode-string.cpp",
+          "sha": "a79ac600d952a0e522bc134f3ecf03edae3d71d6",
+          "lastSyncedAt": "2026-12-09T05:30:58.341Z"
         }
       ]
     },
