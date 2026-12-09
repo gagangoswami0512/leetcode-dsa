@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-09T05:28:47.867Z",
+  "updatedAt": "2026-12-09T05:41:25.599Z",
   "problems": [
     {
       "frontendId": "48",
@@ -164,6 +164,26 @@
           "path": "0867-transpose-matrix/0867-transpose-matrix.cpp",
           "sha": "4967098fa85ce911ae9f80ca05c6a863888e3aad",
           "lastSyncedAt": "2026-12-09T05:25:14.961Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1672",
+      "title": "Richest Customer Wealth",
+      "slug": "richest-customer-wealth",
+      "problemName": "1672-richest-customer-wealth",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/richest-customer-wealth/",
+      "folderPath": "1672-richest-customer-wealth/",
+      "readmePath": "1672-richest-customer-wealth/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1672-richest-customer-wealth.cpp",
+          "path": "1672-richest-customer-wealth/1672-richest-customer-wealth.cpp",
+          "sha": "b7cb8554967a88ac041242d3c6092cbaa6e568ac",
+          "lastSyncedAt": "2026-12-09T05:41:25.599Z"
         }
       ]
     },
