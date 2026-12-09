@@ -5,7 +5,7 @@
     "name": "Design",
     "tagId": "25"
   },
-  "updatedAt": "2026-12-09T05:24:17.674Z",
+  "updatedAt": "2026-12-09T05:25:41.611Z",
   "problems": [
     {
       "frontendId": "225",
@@ -63,7 +63,7 @@
           "filename": "0705-design-hashset.cpp",
           "path": "0705-design-hashset/0705-design-hashset.cpp",
           "sha": "50dadf2fbd3c45626ad6266cf7626d69f8121d60",
-          "lastSyncedAt": "2026-12-06T09:53:51.466Z"
+          "lastSyncedAt": "2026-12-09T05:25:41.611Z"
         }
       ]
     }
