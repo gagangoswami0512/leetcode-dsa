@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-09T05:38:51.712Z",
+  "updatedAt": "2026-12-09T05:38:59.820Z",
   "problems": [
     {
       "frontendId": "9",
@@ -104,6 +104,26 @@
           "path": "0202-happy-number/0202-happy-number.cpp",
           "sha": "1a411e45c684a098b6cda689d6c04da109e80c48",
           "lastSyncedAt": "2026-12-09T05:22:46.139Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "258",
+      "title": "Add Digits",
+      "slug": "add-digits",
+      "problemName": "0258-add-digits",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/add-digits/",
+      "folderPath": "0258-add-digits/",
+      "readmePath": "0258-add-digits/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0258-add-digits.cpp",
+          "path": "0258-add-digits/0258-add-digits.cpp",
+          "sha": "cf5759c5b45d12b3fe9e859bb321179cb6e5166f",
+          "lastSyncedAt": "2026-12-09T05:38:59.820Z"
         }
       ]
     },
