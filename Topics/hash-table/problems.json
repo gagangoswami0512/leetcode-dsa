@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-09T05:20:45.760Z",
+  "updatedAt": "2026-12-09T05:20:53.849Z",
   "problems": [
     {
       "frontendId": "1",
@@ -283,7 +283,7 @@
           "filename": "0383-ransom-note.cpp",
           "path": "0383-ransom-note/0383-ransom-note.cpp",
           "sha": "20eb400ca94c308483334c68d155115edee48630",
-          "lastSyncedAt": "2026-12-06T19:50:20.390Z"
+          "lastSyncedAt": "2026-12-09T05:20:53.849Z"
         }
       ]
     },
