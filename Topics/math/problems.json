@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-09T05:42:31.117Z",
+  "updatedAt": "2026-12-09T05:42:50.656Z",
   "problems": [
     {
       "frontendId": "9",
@@ -384,6 +384,26 @@
           "path": "2769-find-the-maximum-achievable-number/2769-find-the-maximum-achievable-number.cpp",
           "sha": "bda2bc8cc1bf94ae5d6d2da32b9dab77d15edac0",
           "lastSyncedAt": "2026-12-09T05:38:23.108Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2843",
+      "title": "  Count Symmetric Integers",
+      "slug": "count-symmetric-integers",
+      "problemName": "2843-count-symmetric-integers",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-symmetric-integers/",
+      "folderPath": "2843-count-symmetric-integers/",
+      "readmePath": "2843-count-symmetric-integers/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2843-count-symmetric-integers.cpp",
+          "path": "2843-count-symmetric-integers/2843-count-symmetric-integers.cpp",
+          "sha": "3f9a554eb9ddafabdf7496a5d6e3ede1e596fd64",
+          "lastSyncedAt": "2026-12-09T05:42:50.656Z"
         }
       ]
     },
