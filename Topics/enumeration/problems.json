@@ -5,7 +5,7 @@
     "name": "Enumeration",
     "tagId": "61066"
   },
-  "updatedAt": "2026-12-09T05:40:33.486Z",
+  "updatedAt": "2026-12-09T05:42:50.656Z",
   "problems": [
     {
       "frontendId": "2309",
@@ -24,6 +24,26 @@
           "path": "2309-greatest-english-letter-in-upper-and-lower-case/2309-greatest-english-letter-in-upper-and-lower-case.cpp",
           "sha": "2529621b660250f47bc0862fcb159e6c149e68b4",
           "lastSyncedAt": "2026-12-09T05:40:33.486Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2843",
+      "title": "  Count Symmetric Integers",
+      "slug": "count-symmetric-integers",
+      "problemName": "2843-count-symmetric-integers",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-symmetric-integers/",
+      "folderPath": "2843-count-symmetric-integers/",
+      "readmePath": "2843-count-symmetric-integers/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2843-count-symmetric-integers.cpp",
+          "path": "2843-count-symmetric-integers/2843-count-symmetric-integers.cpp",
+          "sha": "3f9a554eb9ddafabdf7496a5d6e3ede1e596fd64",
+          "lastSyncedAt": "2026-12-09T05:42:50.656Z"
         }
       ]
     }
