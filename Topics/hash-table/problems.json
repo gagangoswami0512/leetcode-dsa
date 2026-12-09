@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-09T05:25:06.177Z",
+  "updatedAt": "2026-12-09T05:25:27.025Z",
   "problems": [
     {
       "frontendId": "1",
@@ -63,7 +63,7 @@
           "filename": "0073-set-matrix-zeroes.cpp",
           "path": "0073-set-matrix-zeroes/0073-set-matrix-zeroes.cpp",
           "sha": "ba8681e8684960611e133bccb5146138a1b249b6",
-          "lastSyncedAt": "2026-12-06T09:53:31.812Z"
+          "lastSyncedAt": "2026-12-09T05:25:27.025Z"
         }
       ]
     },
