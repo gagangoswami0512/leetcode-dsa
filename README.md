@@ -6,17 +6,16 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 80 | 50 | 30 | 0 |
+| 131 | 90 | 41 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 3 days | 3 days | 59 |
+| 1 days | 4 days | 92 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-10-30 | 3 |
 | 2026-10-31 | 1 |
 | 2026-11-02 | 1 |
 | 2026-11-03 | 2 |
@@ -30,60 +29,73 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 | 2026-12-06 | 1 |
 | 2026-12-07 | 2 |
 | 2026-12-08 | 1 |
+| 2026-12-10 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 52 | 65% |
-| Hash Table | 29 | 36% |
-| String | 23 | 29% |
-| Sorting | 16 | 20% |
-| Two Pointers | 14 | 18% |
-| Binary Search | 13 | 16% |
-| Math | 10 | 13% |
-| Matrix | 9 | 11% |
-| Counting | 8 | 10% |
-| Divide and Conquer | 6 | 8% |
+| Array | 76 | 58% |
+| String | 42 | 32% |
+| Hash Table | 34 | 26% |
+| Math | 24 | 18% |
+| Two Pointers | 21 | 16% |
+| Sorting | 19 | 15% |
+| Binary Search | 14 | 11% |
+| Stack | 13 | 10% |
+| Matrix | 11 | 8% |
+| Simulation | 11 | 8% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 51 |
-| [Binary Search](Topics/binary-search/) | 13 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 2 |
+| [Array](Topics/array/) | 76 |
+| [Binary Search](Topics/binary-search/) | 14 |
+| [Binary Search Tree](Topics/binary-search-tree/) | 2 |
+| [Binary Tree](Topics/binary-tree/) | 2 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 5 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
+| [Brainteaser](Topics/brainteaser/) | 1 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Bucket Sort](Topics/bucket-sort/) | 2 |
-| [Counting](Topics/counting/) | 8 |
-| [Design](Topics/design/) | 3 |
+| [Counting](Topics/counting/) | 9 |
+| [Design](Topics/design/) | 4 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 6 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 5 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 6 |
+| [Enumeration](Topics/enumeration/) | 3 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 1 |
+| [Game Theory](Topics/game-theory/) | 1 |
 | [Geometry](Topics/geometry/) | 1 |
 | [Greedy](Topics/greedy/) | 2 |
 | [Hash Function](Topics/hash-function/) | 1 |
-| [Hash Table](Topics/hash-table/) | 28 |
+| [Hash Table](Topics/hash-table/) | 34 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 6 |
 | [K-D Tree](Topics/k-d-tree/) | 1 |
 | [Linked List](Topics/linked-list/) | 3 |
-| [Math](Topics/math/) | 10 |
-| [Matrix](Topics/matrix/) | 9 |
-| [Monotonic Stack](Topics/monotonic-stack/) | 1 |
+| [Math](Topics/math/) | 24 |
+| [Matrix](Topics/matrix/) | 10 |
+| [Minimax](Topics/minimax-algorithm/) | 1 |
+| [Monotonic Stack](Topics/monotonic-stack/) | 3 |
 | [Newton's Method](Topics/newtons-method/) | 1 |
-| [Prefix Sum](Topics/prefix-sum/) | 4 |
+| [Number Theory](Topics/number-theory/) | 2 |
+| [Prefix Sum](Topics/prefix-sum/) | 8 |
+| [Primality Test](Topics/primality-test/) | 1 |
 | [Queue](Topics/queue/) | 3 |
 | [Quickselect](Topics/quickselect/) | 3 |
 | [Quicksort](Topics/quicksort/) | 1 |
-| [Simulation](Topics/simulation/) | 4 |
-| [Sliding Window](Topics/sliding-window/) | 4 |
-| [Sorting](Topics/sorting/) | 16 |
-| [Stack](Topics/stack/) | 6 |
-| [String](Topics/string/) | 23 |
+| [Recursion](Topics/recursion/) | 2 |
+| [Sieve Theory](Topics/sieve-theory/) | 1 |
+| [Simulation](Topics/simulation/) | 11 |
+| [Sliding Window](Topics/sliding-window/) | 6 |
+| [Sorting](Topics/sorting/) | 19 |
+| [Stack](Topics/stack/) | 13 |
+| [String](Topics/string/) | 42 |
 | [Ternary Search](Topics/ternary-search/) | 1 |
+| [Tree](Topics/tree/) | 2 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 14 |
+| [Two Pointers](Topics/two-pointers/) | 21 |
 | [Union-Find](Topics/union-find/) | 1 |
+| [Zero-Sum Game](Topics/zero-sum-game/) | 1 |
 <!---LeetHub Summary End-->
