@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-09T05:19:27.726Z",
+  "updatedAt": "2026-12-09T05:20:27.853Z",
   "problems": [
     {
       "frontendId": "14",
@@ -303,7 +303,7 @@
           "filename": "0451-sort-characters-by-frequency.cpp",
           "path": "0451-sort-characters-by-frequency/0451-sort-characters-by-frequency.cpp",
           "sha": "02369b6bde117a69135bb962612a1eb5629645a7",
-          "lastSyncedAt": "2026-12-07T12:59:49.698Z"
+          "lastSyncedAt": "2026-12-09T05:20:27.853Z"
         }
       ]
     },
