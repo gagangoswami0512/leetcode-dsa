@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-09T05:38:59.820Z",
+  "updatedAt": "2026-12-09T05:41:38.120Z",
   "problems": [
     {
       "frontendId": "54",
@@ -124,6 +124,26 @@
           "path": "0867-transpose-matrix/0867-transpose-matrix.cpp",
           "sha": "4967098fa85ce911ae9f80ca05c6a863888e3aad",
           "lastSyncedAt": "2026-12-09T05:25:14.961Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1929",
+      "title": "Concatenation of Array",
+      "slug": "concatenation-of-array",
+      "problemName": "1929-concatenation-of-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/concatenation-of-array/",
+      "folderPath": "1929-concatenation-of-array/",
+      "readmePath": "1929-concatenation-of-array/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1929-concatenation-of-array.cpp",
+          "path": "1929-concatenation-of-array/1929-concatenation-of-array.cpp",
+          "sha": "7df03bef36dadb8783d32bc8cc5ecb1b7e3e8520",
+          "lastSyncedAt": "2026-12-09T05:41:38.120Z"
         }
       ]
     },
