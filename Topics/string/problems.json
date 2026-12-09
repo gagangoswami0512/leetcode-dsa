@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-09T05:42:02.308Z",
+  "updatedAt": "2026-12-09T05:42:42.398Z",
   "problems": [
     {
       "frontendId": "14",
@@ -624,6 +624,26 @@
           "path": "1678-goal-parser-interpretation/1678-goal-parser-interpretation.cpp",
           "sha": "4393963cfc8ed4c87c34b1ecc9449cc76a51d542",
           "lastSyncedAt": "2026-12-09T05:40:10.987Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1784",
+      "title": "Check if Binary String Has at Most One Segment of Ones",
+      "slug": "check-if-binary-string-has-at-most-one-segment-of-ones",
+      "problemName": "1784-check-if-binary-string-has-at-most-one-segment-of-ones",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-binary-string-has-at-most-one-segment-of-ones/",
+      "folderPath": "1784-check-if-binary-string-has-at-most-one-segment-of-ones/",
+      "readmePath": "1784-check-if-binary-string-has-at-most-one-segment-of-ones/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1784-check-if-binary-string-has-at-most-one-segment-of-ones.cpp",
+          "path": "1784-check-if-binary-string-has-at-most-one-segment-of-ones/1784-check-if-binary-string-has-at-most-one-segment-of-ones.cpp",
+          "sha": "c93060b8a266fca80e563a1004fee601c34fbf43",
+          "lastSyncedAt": "2026-12-09T05:42:42.398Z"
         }
       ]
     },
