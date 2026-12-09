@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-09T05:20:04.556Z",
+  "updatedAt": "2026-12-09T05:33:39.579Z",
   "problems": [
     {
       "frontendId": "53",
@@ -104,6 +104,26 @@
           "path": "0392-is-subsequence/0392-is-subsequence.cpp",
           "sha": "c278868a0ee8cf48eec7bf24d1cbb8b5b297b401",
           "lastSyncedAt": "2026-12-09T05:18:01.795Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "877",
+      "title": "Stone Game",
+      "slug": "stone-game",
+      "problemName": "0877-stone-game",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/stone-game/",
+      "folderPath": "0877-stone-game/",
+      "readmePath": "0877-stone-game/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0877-stone-game.cpp",
+          "path": "0877-stone-game/0877-stone-game.cpp",
+          "sha": "d6af230485be9c834fdde3a448d97c74933b53fc",
+          "lastSyncedAt": "2026-12-09T05:33:39.579Z"
         }
       ]
     }
