@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-09T05:30:44.830Z",
+  "updatedAt": "2026-12-09T05:31:21.433Z",
   "problems": [
     {
       "frontendId": "1",
@@ -44,6 +44,26 @@
           "path": "0014-longest-common-prefix/0014-longest-common-prefix.cpp",
           "sha": "95fa2b8f69224506e4ca7853e3e0a41e45a089b0",
           "lastSyncedAt": "2026-12-09T05:27:10.692Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "16",
+      "title": "3Sum Closest",
+      "slug": "3sum-closest",
+      "problemName": "0016-3sum-closest",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/3sum-closest/",
+      "folderPath": "0016-3sum-closest/",
+      "readmePath": "0016-3sum-closest/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0016-3sum-closest.cpp",
+          "path": "0016-3sum-closest/0016-3sum-closest.cpp",
+          "sha": "0026167f1f5ee3f18a5874edb756fc25f3822a4e",
+          "lastSyncedAt": "2026-12-09T05:31:21.433Z"
         }
       ]
     },
