@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-09T05:27:19.066Z",
+  "updatedAt": "2026-12-09T05:27:42.934Z",
   "problems": [
     {
       "frontendId": "48",
@@ -123,7 +123,7 @@
           "filename": "0378-kth-smallest-element-in-a-sorted-matrix.cpp",
           "path": "0378-kth-smallest-element-in-a-sorted-matrix/0378-kth-smallest-element-in-a-sorted-matrix.cpp",
           "sha": "9d7179e36b3dc30487ed109c2bb9f61fd7ca5773",
-          "lastSyncedAt": "2026-12-06T09:56:30.627Z"
+          "lastSyncedAt": "2026-12-09T05:27:42.934Z"
         }
       ]
     },
