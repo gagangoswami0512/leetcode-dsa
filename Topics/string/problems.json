@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-09T05:41:01.761Z",
+  "updatedAt": "2026-12-09T05:41:10.133Z",
   "problems": [
     {
       "frontendId": "14",
@@ -404,6 +404,26 @@
           "path": "0451-sort-characters-by-frequency/0451-sort-characters-by-frequency.cpp",
           "sha": "02369b6bde117a69135bb962612a1eb5629645a7",
           "lastSyncedAt": "2026-12-09T05:20:27.853Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "520",
+      "title": "Detect Capital",
+      "slug": "detect-capital",
+      "problemName": "0520-detect-capital",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/detect-capital/",
+      "folderPath": "0520-detect-capital/",
+      "readmePath": "0520-detect-capital/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0520-detect-capital.cpp",
+          "path": "0520-detect-capital/0520-detect-capital.cpp",
+          "sha": "d4dc3801b330a96356568b2b01472dc4b95f9ed9",
+          "lastSyncedAt": "2026-12-09T05:41:10.133Z"
         }
       ]
     },
