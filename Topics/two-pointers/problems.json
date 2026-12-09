@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-08T15:37:37.704Z",
+  "updatedAt": "2026-12-09T05:17:14.031Z",
   "problems": [
     {
       "frontendId": "26",
@@ -43,7 +43,7 @@
           "filename": "0027-remove-element.cpp",
           "path": "0027-remove-element/0027-remove-element.cpp",
           "sha": "9df53cbc42d42f6d3a4824607751c4b7aa647f5e",
-          "lastSyncedAt": "2026-12-08T15:37:37.704Z"
+          "lastSyncedAt": "2026-12-09T05:17:14.031Z"
         }
       ]
     },
