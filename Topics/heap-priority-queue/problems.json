@@ -5,7 +5,7 @@
     "name": "Heap (Priority Queue)",
     "tagId": "61050"
   },
-  "updatedAt": "2026-12-09T05:20:27.853Z",
+  "updatedAt": "2026-12-09T05:21:01.248Z",
   "problems": [
     {
       "frontendId": "215",
@@ -123,7 +123,7 @@
           "filename": "1046-last-stone-weight.cpp",
           "path": "1046-last-stone-weight/1046-last-stone-weight.cpp",
           "sha": "a9e7d2ab1cf49b8d299121d43f075c661eeb3614",
-          "lastSyncedAt": "2026-12-06T19:50:28.024Z"
+          "lastSyncedAt": "2026-12-09T05:21:01.248Z"
         }
       ]
     }
