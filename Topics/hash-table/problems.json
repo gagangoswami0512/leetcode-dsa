@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-09T05:23:44.051Z",
+  "updatedAt": "2026-12-09T05:24:37.382Z",
   "problems": [
     {
       "frontendId": "1",
@@ -303,7 +303,7 @@
           "filename": "0387-first-unique-character-in-a-string.cpp",
           "path": "0387-first-unique-character-in-a-string/0387-first-unique-character-in-a-string.cpp",
           "sha": "8530b7a15c12729fc3d5e4792c70914a088193e3",
-          "lastSyncedAt": "2026-12-06T19:53:34.233Z"
+          "lastSyncedAt": "2026-12-09T05:24:37.382Z"
         }
       ]
     },
