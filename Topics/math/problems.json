@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-09T05:33:39.579Z",
+  "updatedAt": "2026-12-09T05:37:41.572Z",
   "problems": [
     {
       "frontendId": "9",
@@ -184,6 +184,26 @@
           "path": "0973-k-closest-points-to-origin/0973-k-closest-points-to-origin.cpp",
           "sha": "4c340eb1f719f75f4b896313e25ca1459b9d4ab5",
           "lastSyncedAt": "2026-12-09T05:21:20.702Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1512",
+      "title": "Number of Good Pairs",
+      "slug": "number-of-good-pairs",
+      "problemName": "1512-number-of-good-pairs",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-good-pairs/",
+      "folderPath": "1512-number-of-good-pairs/",
+      "readmePath": "1512-number-of-good-pairs/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1512-number-of-good-pairs.cpp",
+          "path": "1512-number-of-good-pairs/1512-number-of-good-pairs.cpp",
+          "sha": "f42a89ac3a26675896b83b9be735784bf5641d8e",
+          "lastSyncedAt": "2026-12-09T05:37:41.572Z"
         }
       ]
     },
