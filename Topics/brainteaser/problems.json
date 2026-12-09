@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "brainteaser",
+    "name": "Brainteaser",
+    "tagId": "32"
+  },
+  "updatedAt": "2026-12-09T05:39:53.921Z",
+  "problems": [
+    {
+      "frontendId": "2396",
+      "title": "Strictly Palindromic Number",
+      "slug": "strictly-palindromic-number",
+      "problemName": "2396-strictly-palindromic-number",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/strictly-palindromic-number/",
+      "folderPath": "2396-strictly-palindromic-number/",
+      "readmePath": "2396-strictly-palindromic-number/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2396-strictly-palindromic-number.cpp",
+          "path": "2396-strictly-palindromic-number/2396-strictly-palindromic-number.cpp",
+          "sha": "b9e2b01975d80110b65d0575b48687a1862c72dc",
+          "lastSyncedAt": "2026-12-09T05:39:53.921Z"
+        }
+      ]
+    }
+  ]
+}
