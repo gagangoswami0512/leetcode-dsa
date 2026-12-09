@@ -5,7 +5,7 @@
     "name": "Counting",
     "tagId": "61062"
   },
-  "updatedAt": "2026-12-09T05:28:59.662Z",
+  "updatedAt": "2026-12-09T05:37:41.572Z",
   "problems": [
     {
       "frontendId": "169",
@@ -144,6 +144,26 @@
           "path": "1394-find-lucky-integer-in-an-array/1394-find-lucky-integer-in-an-array.cpp",
           "sha": "5567f815e984d739c99356d943a494eafa014b8b",
           "lastSyncedAt": "2026-12-09T05:25:06.177Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1512",
+      "title": "Number of Good Pairs",
+      "slug": "number-of-good-pairs",
+      "problemName": "1512-number-of-good-pairs",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-good-pairs/",
+      "folderPath": "1512-number-of-good-pairs/",
+      "readmePath": "1512-number-of-good-pairs/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1512-number-of-good-pairs.cpp",
+          "path": "1512-number-of-good-pairs/1512-number-of-good-pairs.cpp",
+          "sha": "f42a89ac3a26675896b83b9be735784bf5641d8e",
+          "lastSyncedAt": "2026-12-09T05:37:41.572Z"
         }
       ]
     },
