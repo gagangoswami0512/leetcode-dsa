@@ -5,8 +5,28 @@
     "name": "Enumeration",
     "tagId": "61066"
   },
-  "updatedAt": "2026-12-09T05:42:50.656Z",
+  "updatedAt": "2026-12-09T05:43:46.897Z",
   "problems": [
+    {
+      "frontendId": "204",
+      "title": "Count Primes",
+      "slug": "count-primes",
+      "problemName": "0204-count-primes",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/count-primes/",
+      "folderPath": "0204-count-primes/",
+      "readmePath": "0204-count-primes/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0204-count-primes.cpp",
+          "path": "0204-count-primes/0204-count-primes.cpp",
+          "sha": "b512559c7b6a22db7909e04b7284b7afe6dc1227",
+          "lastSyncedAt": "2026-12-09T05:43:46.897Z"
+        }
+      ]
+    },
     {
       "frontendId": "2309",
       "title": "Greatest English Letter in Upper and Lower Case",
