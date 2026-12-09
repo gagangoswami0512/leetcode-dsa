@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-09T05:28:15.062Z",
+  "updatedAt": "2026-12-09T05:28:42.281Z",
   "problems": [
     {
       "frontendId": "1",
@@ -223,7 +223,7 @@
           "filename": "0290-word-pattern.cpp",
           "path": "0290-word-pattern/0290-word-pattern.cpp",
           "sha": "ff18a16fe0cb71bb7d937937a2954537cea377e1",
-          "lastSyncedAt": "2026-12-06T09:57:56.953Z"
+          "lastSyncedAt": "2026-12-09T05:28:42.281Z"
         }
       ]
     },
