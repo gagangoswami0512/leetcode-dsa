@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-09T05:39:53.921Z",
+  "updatedAt": "2026-12-09T05:42:02.308Z",
   "problems": [
     {
       "frontendId": "9",
@@ -164,6 +164,26 @@
           "path": "0342-power-of-four/0342-power-of-four.cpp",
           "sha": "7e2d6bd276c188d813a5a53a3a1d75b6c777d269",
           "lastSyncedAt": "2026-12-09T05:39:41.414Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "412",
+      "title": "Fizz Buzz",
+      "slug": "fizz-buzz",
+      "problemName": "0412-fizz-buzz",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/fizz-buzz/",
+      "folderPath": "0412-fizz-buzz/",
+      "readmePath": "0412-fizz-buzz/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0412-fizz-buzz.cpp",
+          "path": "0412-fizz-buzz/0412-fizz-buzz.cpp",
+          "sha": "0a8d2e5dd4e5c57f96cf2653db1c17413ae0754c",
+          "lastSyncedAt": "2026-12-09T05:42:02.308Z"
         }
       ]
     },
