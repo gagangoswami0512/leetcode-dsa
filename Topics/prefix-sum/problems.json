@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-07T12:59:42.354Z",
+  "updatedAt": "2026-12-09T05:18:23.945Z",
   "problems": [
     {
       "frontendId": "209",
@@ -23,7 +23,7 @@
           "filename": "0209-minimum-size-subarray-sum.cpp",
           "path": "0209-minimum-size-subarray-sum/0209-minimum-size-subarray-sum.cpp",
           "sha": "39780260bd1cf4b4130de0820165f1a0e9fd41cc",
-          "lastSyncedAt": "2026-12-07T12:58:04.754Z"
+          "lastSyncedAt": "2026-12-09T05:18:23.945Z"
         }
       ]
     },
