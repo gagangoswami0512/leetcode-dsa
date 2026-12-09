@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-09T05:42:50.656Z",
+  "updatedAt": "2026-12-09T05:43:00.254Z",
   "problems": [
     {
       "frontendId": "9",
@@ -304,6 +304,26 @@
           "path": "1512-number-of-good-pairs/1512-number-of-good-pairs.cpp",
           "sha": "f42a89ac3a26675896b83b9be735784bf5641d8e",
           "lastSyncedAt": "2026-12-09T05:37:41.572Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1837",
+      "title": "Sum of Digits in Base K",
+      "slug": "sum-of-digits-in-base-k",
+      "problemName": "1837-sum-of-digits-in-base-k",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-digits-in-base-k/",
+      "folderPath": "1837-sum-of-digits-in-base-k/",
+      "readmePath": "1837-sum-of-digits-in-base-k/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1837-sum-of-digits-in-base-k.cpp",
+          "path": "1837-sum-of-digits-in-base-k/1837-sum-of-digits-in-base-k.cpp",
+          "sha": "0fc18c6f3411b4e8a343293a49de41194b94a6da",
+          "lastSyncedAt": "2026-12-09T05:43:00.254Z"
         }
       ]
     },
