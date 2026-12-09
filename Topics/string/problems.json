@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-09T05:39:30.864Z",
+  "updatedAt": "2026-12-09T05:40:10.987Z",
   "problems": [
     {
       "frontendId": "14",
@@ -524,6 +524,26 @@
           "path": "1662-check-if-two-string-arrays-are-equivalent/1662-check-if-two-string-arrays-are-equivalent.cpp",
           "sha": "60eea560d76c11f104190081ec714f435b5844f1",
           "lastSyncedAt": "2026-12-09T05:37:29.154Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1678",
+      "title": "Goal Parser Interpretation",
+      "slug": "goal-parser-interpretation",
+      "problemName": "1678-goal-parser-interpretation",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/goal-parser-interpretation/",
+      "folderPath": "1678-goal-parser-interpretation/",
+      "readmePath": "1678-goal-parser-interpretation/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1678-goal-parser-interpretation.cpp",
+          "path": "1678-goal-parser-interpretation/1678-goal-parser-interpretation.cpp",
+          "sha": "4393963cfc8ed4c87c34b1ecc9449cc76a51d542",
+          "lastSyncedAt": "2026-12-09T05:40:10.987Z"
         }
       ]
     },
