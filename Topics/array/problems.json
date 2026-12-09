@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-09T05:25:27.025Z",
+  "updatedAt": "2026-12-09T05:25:35.323Z",
   "problems": [
     {
       "frontendId": "1",
@@ -563,7 +563,7 @@
           "filename": "0283-move-zeroes.cpp",
           "path": "0283-move-zeroes/0283-move-zeroes.cpp",
           "sha": "fa2d99016e5b7846c8291c23d9018135c0f2f92e",
-          "lastSyncedAt": "2026-12-06T09:53:42.818Z"
+          "lastSyncedAt": "2026-12-09T05:25:35.323Z"
         }
       ]
     },
