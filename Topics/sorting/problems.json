@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-09T05:19:27.726Z",
+  "updatedAt": "2026-12-09T05:19:39.459Z",
   "problems": [
     {
       "frontendId": "49",
@@ -283,7 +283,7 @@
           "filename": "1636-sort-array-by-increasing-frequency.cpp",
           "path": "1636-sort-array-by-increasing-frequency/1636-sort-array-by-increasing-frequency.cpp",
           "sha": "8cebe3757dde9d846ff6a5f1ab7f81c50b381fde",
-          "lastSyncedAt": "2026-12-07T12:59:01.630Z"
+          "lastSyncedAt": "2026-12-09T05:19:39.459Z"
         }
       ]
     },
