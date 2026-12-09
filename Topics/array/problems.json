@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-09T05:41:17.718Z",
+  "updatedAt": "2026-12-09T05:41:25.599Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1164,6 +1164,26 @@
           "path": "1662-check-if-two-string-arrays-are-equivalent/1662-check-if-two-string-arrays-are-equivalent.cpp",
           "sha": "60eea560d76c11f104190081ec714f435b5844f1",
           "lastSyncedAt": "2026-12-09T05:37:29.154Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1672",
+      "title": "Richest Customer Wealth",
+      "slug": "richest-customer-wealth",
+      "problemName": "1672-richest-customer-wealth",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/richest-customer-wealth/",
+      "folderPath": "1672-richest-customer-wealth/",
+      "readmePath": "1672-richest-customer-wealth/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1672-richest-customer-wealth.cpp",
+          "path": "1672-richest-customer-wealth/1672-richest-customer-wealth.cpp",
+          "sha": "b7cb8554967a88ac041242d3c6092cbaa6e568ac",
+          "lastSyncedAt": "2026-12-09T05:41:25.599Z"
         }
       ]
     },
