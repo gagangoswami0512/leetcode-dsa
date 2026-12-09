@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-09T05:39:53.921Z",
+  "updatedAt": "2026-12-09T05:40:49.774Z",
   "problems": [
     {
       "frontendId": "16",
@@ -204,6 +204,26 @@
           "path": "0283-move-zeroes/0283-move-zeroes.cpp",
           "sha": "fa2d99016e5b7846c8291c23d9018135c0f2f92e",
           "lastSyncedAt": "2026-12-09T05:25:35.323Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "344",
+      "title": "Reverse String",
+      "slug": "reverse-string",
+      "problemName": "0344-reverse-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-string/",
+      "folderPath": "0344-reverse-string/",
+      "readmePath": "0344-reverse-string/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0344-reverse-string.cpp",
+          "path": "0344-reverse-string/0344-reverse-string.cpp",
+          "sha": "cfa3c8d95e00986b894a0f635acd1f69f86a04f9",
+          "lastSyncedAt": "2026-12-09T05:40:49.774Z"
         }
       ]
     },
