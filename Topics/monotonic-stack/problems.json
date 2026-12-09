@@ -5,8 +5,28 @@
     "name": "Monotonic Stack",
     "tagId": "61054"
   },
-  "updatedAt": "2026-12-09T05:28:24.250Z",
+  "updatedAt": "2026-12-09T05:35:57.642Z",
   "problems": [
+    {
+      "frontendId": "503",
+      "title": "Next Greater Element II",
+      "slug": "next-greater-element-ii",
+      "problemName": "0503-next-greater-element-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/next-greater-element-ii/",
+      "folderPath": "0503-next-greater-element-ii/",
+      "readmePath": "0503-next-greater-element-ii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0503-next-greater-element-ii.cpp",
+          "path": "0503-next-greater-element-ii/0503-next-greater-element-ii.cpp",
+          "sha": "44058c807b7736cd0de6cd35beee51aea0cb0150",
+          "lastSyncedAt": "2026-12-09T05:35:57.642Z"
+        }
+      ]
+    },
     {
       "frontendId": "739",
       "title": "Daily Temperatures",
