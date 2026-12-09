@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-09T05:38:30.651Z",
+  "updatedAt": "2026-12-09T05:39:30.864Z",
   "problems": [
     {
       "frontendId": "16",
@@ -264,6 +264,26 @@
           "path": "0392-is-subsequence/0392-is-subsequence.cpp",
           "sha": "c278868a0ee8cf48eec7bf24d1cbb8b5b297b401",
           "lastSyncedAt": "2026-12-09T05:18:01.795Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "541",
+      "title": "Reverse String II",
+      "slug": "reverse-string-ii",
+      "problemName": "0541-reverse-string-ii",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-string-ii/",
+      "folderPath": "0541-reverse-string-ii/",
+      "readmePath": "0541-reverse-string-ii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0541-reverse-string-ii.cpp",
+          "path": "0541-reverse-string-ii/0541-reverse-string-ii.cpp",
+          "sha": "13b9e7e3d083d11621c027dc1d0e4aa7798277c4",
+          "lastSyncedAt": "2026-12-09T05:39:30.864Z"
         }
       ]
     },
