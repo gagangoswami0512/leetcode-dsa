@@ -5,7 +5,7 @@
     "name": "Bucket Sort",
     "tagId": "61060"
   },
-  "updatedAt": "2026-12-09T05:21:52.936Z",
+  "updatedAt": "2026-12-10T02:54:43.317Z",
   "problems": [
     {
       "frontendId": "347",
@@ -43,7 +43,7 @@
           "filename": "0451-sort-characters-by-frequency.cpp",
           "path": "0451-sort-characters-by-frequency/0451-sort-characters-by-frequency.cpp",
           "sha": "02369b6bde117a69135bb962612a1eb5629645a7",
-          "lastSyncedAt": "2026-12-09T05:20:27.853Z"
+          "lastSyncedAt": "2026-12-10T02:54:43.317Z"
         }
       ]
     }
