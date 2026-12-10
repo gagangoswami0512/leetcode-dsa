@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-10T02:54:07.937Z",
+  "updatedAt": "2026-12-10T02:55:44.640Z",
   "problems": [
     {
       "frontendId": "9",
@@ -283,7 +283,7 @@
           "filename": "0973-k-closest-points-to-origin.cpp",
           "path": "0973-k-closest-points-to-origin/0973-k-closest-points-to-origin.cpp",
           "sha": "4c340eb1f719f75f4b896313e25ca1459b9d4ab5",
-          "lastSyncedAt": "2026-12-09T05:21:20.702Z"
+          "lastSyncedAt": "2026-12-10T02:55:44.640Z"
         }
       ]
     },
