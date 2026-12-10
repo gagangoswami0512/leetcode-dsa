@@ -6,7 +6,7 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 132 | 91 | 41 | 0 |
+| 133 | 92 | 41 | 0 |
 
 ## Activity
 
@@ -29,20 +29,20 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 | 2026-12-06 | 1 |
 | 2026-12-07 | 2 |
 | 2026-12-08 | 1 |
-| 2026-12-10 | 2 |
+| 2026-12-10 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 76 | 58% |
+| Array | 76 | 57% |
 | String | 42 | 32% |
 | Hash Table | 34 | 26% |
 | Math | 24 | 18% |
-| Two Pointers | 21 | 16% |
+| Two Pointers | 22 | 17% |
 | Sorting | 19 | 14% |
 | Binary Search | 14 | 11% |
-| Stack | 13 | 10% |
+| Stack | 14 | 11% |
 | Matrix | 11 | 8% |
 | Simulation | 11 | 8% |
 
@@ -73,7 +73,7 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 | [Hash Table](Topics/hash-table/) | 34 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 6 |
 | [K-D Tree](Topics/k-d-tree/) | 1 |
-| [Linked List](Topics/linked-list/) | 4 |
+| [Linked List](Topics/linked-list/) | 5 |
 | [Math](Topics/math/) | 24 |
 | [Matrix](Topics/matrix/) | 10 |
 | [Minimax](Topics/minimax-algorithm/) | 1 |
@@ -85,17 +85,17 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 | [Queue](Topics/queue/) | 3 |
 | [Quickselect](Topics/quickselect/) | 3 |
 | [Quicksort](Topics/quicksort/) | 1 |
-| [Recursion](Topics/recursion/) | 3 |
+| [Recursion](Topics/recursion/) | 4 |
 | [Sieve Theory](Topics/sieve-theory/) | 1 |
 | [Simulation](Topics/simulation/) | 11 |
 | [Sliding Window](Topics/sliding-window/) | 6 |
 | [Sorting](Topics/sorting/) | 19 |
-| [Stack](Topics/stack/) | 13 |
+| [Stack](Topics/stack/) | 14 |
 | [String](Topics/string/) | 42 |
 | [Ternary Search](Topics/ternary-search/) | 1 |
 | [Tree](Topics/tree/) | 2 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 21 |
+| [Two Pointers](Topics/two-pointers/) | 22 |
 | [Union-Find](Topics/union-find/) | 1 |
 | [Zero-Sum Game](Topics/zero-sum-game/) | 1 |
 <!---LeetHub Summary End-->
