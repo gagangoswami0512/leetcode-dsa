@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-10T02:51:40.113Z",
+  "updatedAt": "2026-12-10T02:52:13.903Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1403,7 +1403,7 @@
           "filename": "2215-find-the-difference-of-two-arrays.cpp",
           "path": "2215-find-the-difference-of-two-arrays/2215-find-the-difference-of-two-arrays.cpp",
           "sha": "60ff250dce6664a9295e645cd54041f67ec9f75b",
-          "lastSyncedAt": "2026-12-09T05:17:50.893Z"
+          "lastSyncedAt": "2026-12-10T02:52:13.903Z"
         }
       ]
     },
