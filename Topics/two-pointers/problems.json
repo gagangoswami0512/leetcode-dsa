@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-10T02:57:18.344Z",
+  "updatedAt": "2026-12-10T17:12:16.462Z",
   "problems": [
     {
       "frontendId": "16",
@@ -184,6 +184,26 @@
           "path": "0202-happy-number/0202-happy-number.cpp",
           "sha": "1a411e45c684a098b6cda689d6c04da109e80c48",
           "lastSyncedAt": "2026-12-10T02:57:18.344Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "234",
+      "title": "Palindrome Linked List",
+      "slug": "palindrome-linked-list",
+      "problemName": "0234-palindrome-linked-list",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/palindrome-linked-list/",
+      "folderPath": "0234-palindrome-linked-list/",
+      "readmePath": "0234-palindrome-linked-list/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0234-palindrome-linked-list.cpp",
+          "path": "0234-palindrome-linked-list/0234-palindrome-linked-list.cpp",
+          "sha": "dce6508857de052d34736ed7815ab6aaaa0411a3",
+          "lastSyncedAt": "2026-12-10T17:12:16.462Z"
         }
       ]
     },
