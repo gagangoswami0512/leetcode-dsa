@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-10T02:55:44.640Z",
+  "updatedAt": "2026-12-10T02:56:08.756Z",
   "problems": [
     {
       "frontendId": "1",
@@ -183,7 +183,7 @@
           "filename": "0049-group-anagrams.cpp",
           "path": "0049-group-anagrams/0049-group-anagrams.cpp",
           "sha": "3270afac2a2819abd3e66898b6a56a0854d004ec",
-          "lastSyncedAt": "2026-12-09T05:21:41.877Z"
+          "lastSyncedAt": "2026-12-10T02:56:08.756Z"
         }
       ]
     },
