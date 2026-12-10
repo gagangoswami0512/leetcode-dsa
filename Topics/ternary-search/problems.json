@@ -5,7 +5,7 @@
     "name": "Ternary Search",
     "tagId": "79567"
   },
-  "updatedAt": "2026-12-09T05:22:11.035Z",
+  "updatedAt": "2026-12-10T02:56:41.331Z",
   "problems": [
     {
       "frontendId": "852",
@@ -23,7 +23,7 @@
           "filename": "0852-peak-index-in-a-mountain-array.cpp",
           "path": "0852-peak-index-in-a-mountain-array/0852-peak-index-in-a-mountain-array.cpp",
           "sha": "de05ae56707b2f201fd80ef2a5c11e014efac087",
-          "lastSyncedAt": "2026-12-09T05:22:11.035Z"
+          "lastSyncedAt": "2026-12-10T02:56:41.331Z"
         }
       ]
     }
