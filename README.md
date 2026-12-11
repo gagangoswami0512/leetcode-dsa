@@ -6,7 +6,7 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 135 | 93 | 42 | 0 |
+| 136 | 93 | 43 | 0 |
 
 ## Activity
 
@@ -29,7 +29,7 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 | 2026-12-07 | 2 |
 | 2026-12-08 | 1 |
 | 2026-12-10 | 4 |
-| 2026-12-12 | 1 |
+| 2026-12-12 | 2 |
 
 ## Top Tags
 
@@ -39,8 +39,8 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 | String | 42 | 31% |
 | Hash Table | 35 | 26% |
 | Math | 24 | 18% |
-| Two Pointers | 23 | 17% |
-| Sorting | 19 | 14% |
+| Two Pointers | 24 | 18% |
+| Sorting | 20 | 15% |
 | Binary Search | 14 | 10% |
 | Stack | 14 | 10% |
 | Matrix | 11 | 8% |
@@ -62,7 +62,7 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 | [Bucket Sort](Topics/bucket-sort/) | 2 |
 | [Counting](Topics/counting/) | 9 |
 | [Design](Topics/design/) | 4 |
-| [Divide and Conquer](Topics/divide-and-conquer/) | 6 |
+| [Divide and Conquer](Topics/divide-and-conquer/) | 7 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 6 |
 | [Enumeration](Topics/enumeration/) | 3 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 2 |
@@ -73,9 +73,10 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 | [Hash Table](Topics/hash-table/) | 35 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 6 |
 | [K-D Tree](Topics/k-d-tree/) | 1 |
-| [Linked List](Topics/linked-list/) | 6 |
+| [Linked List](Topics/linked-list/) | 7 |
 | [Math](Topics/math/) | 24 |
 | [Matrix](Topics/matrix/) | 10 |
+| [Merge Sort](Topics/merge-sort/) | 1 |
 | [Minimax](Topics/minimax-algorithm/) | 1 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 3 |
 | [Newton's Method](Topics/newtons-method/) | 1 |
@@ -89,13 +90,13 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 | [Sieve Theory](Topics/sieve-theory/) | 1 |
 | [Simulation](Topics/simulation/) | 11 |
 | [Sliding Window](Topics/sliding-window/) | 6 |
-| [Sorting](Topics/sorting/) | 19 |
+| [Sorting](Topics/sorting/) | 20 |
 | [Stack](Topics/stack/) | 14 |
 | [String](Topics/string/) | 42 |
 | [Ternary Search](Topics/ternary-search/) | 1 |
 | [Tree](Topics/tree/) | 2 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 23 |
+| [Two Pointers](Topics/two-pointers/) | 24 |
 | [Union-Find](Topics/union-find/) | 1 |
 | [Zero-Sum Game](Topics/zero-sum-game/) | 1 |
 <!---LeetHub Summary End-->
