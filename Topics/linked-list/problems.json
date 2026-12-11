@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-11T19:33:23.575Z",
+  "updatedAt": "2026-12-11T19:56:02.112Z",
   "problems": [
     {
       "frontendId": "141",
@@ -24,6 +24,26 @@
           "path": "0141-linked-list-cycle/0141-linked-list-cycle.cpp",
           "sha": "2092f990ac1a0f862311af7fc4f203f136da4eed",
           "lastSyncedAt": "2026-12-11T19:33:23.575Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "148",
+      "title": "Sort List",
+      "slug": "sort-list",
+      "problemName": "0148-sort-list",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-list/",
+      "folderPath": "0148-sort-list/",
+      "readmePath": "0148-sort-list/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0148-sort-list.cpp",
+          "path": "0148-sort-list/0148-sort-list.cpp",
+          "sha": "48a4295006ddf34a48e88a49470de322cc98e5fb",
+          "lastSyncedAt": "2026-12-11T19:56:02.112Z"
         }
       ]
     },
