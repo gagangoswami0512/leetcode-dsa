@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-13T17:05:42.430Z",
+  "updatedAt": "2026-12-13T17:06:29.413Z",
   "problems": [
     {
       "frontendId": "1",
@@ -383,7 +383,7 @@
           "filename": "0389-find-the-difference.cpp",
           "path": "0389-find-the-difference/0389-find-the-difference.cpp",
           "sha": "e183df920f8b4cc4da3754e126d6bed4a8dda884",
-          "lastSyncedAt": "2026-12-09T05:39:15.154Z"
+          "lastSyncedAt": "2026-12-13T17:06:29.413Z"
         }
       ]
     },
