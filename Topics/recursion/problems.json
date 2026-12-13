@@ -5,7 +5,7 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-12-13T17:09:12.918Z",
+  "updatedAt": "2026-12-13T17:10:03.026Z",
   "problems": [
     {
       "frontendId": "50",
@@ -44,6 +44,26 @@
           "path": "0206-reverse-linked-list/0206-reverse-linked-list.cpp",
           "sha": "09f820ae7c0a33fe22e1aa191b1c07b5b41c39e2",
           "lastSyncedAt": "2026-12-13T16:17:15.495Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "231",
+      "title": "Power of Two",
+      "slug": "power-of-two",
+      "problemName": "0231-power-of-two",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/power-of-two/",
+      "folderPath": "0231-power-of-two/",
+      "readmePath": "0231-power-of-two/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0231-power-of-two.cpp",
+          "path": "0231-power-of-two/0231-power-of-two.cpp",
+          "sha": "bb7e32fad2e3d987406b3ab42f95b02d9531dba1",
+          "lastSyncedAt": "2026-12-13T17:10:03.026Z"
         }
       ]
     },
