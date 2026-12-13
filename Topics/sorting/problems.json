@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-13T17:02:12.924Z",
+  "updatedAt": "2026-12-13T17:03:42.077Z",
   "problems": [
     {
       "frontendId": "16",
@@ -23,7 +23,7 @@
           "filename": "0016-3sum-closest.cpp",
           "path": "0016-3sum-closest/0016-3sum-closest.cpp",
           "sha": "0026167f1f5ee3f18a5874edb756fc25f3822a4e",
-          "lastSyncedAt": "2026-12-09T05:31:21.433Z"
+          "lastSyncedAt": "2026-12-13T17:03:42.077Z"
         }
       ]
     },
