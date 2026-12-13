@@ -6,16 +6,17 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 138 | 93 | 45 | 0 |
+| 147 | 100 | 47 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 4 days | 94 |
+| 2 days | 4 days | 99 |
 
 | Date | Problems |
 | --- | ---: |
+| 2026-11-02 | 1 |
 | 2026-11-03 | 2 |
 | 2026-11-04 | 1 |
 | 2026-11-09 | 1 |
@@ -26,7 +27,6 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 | 2026-12-04 | 1 |
 | 2026-12-06 | 1 |
 | 2026-12-07 | 2 |
-| 2026-12-08 | 1 |
 | 2026-12-10 | 4 |
 | 2026-12-12 | 2 |
 | 2026-12-13 | 2 |
@@ -35,47 +35,48 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 78 | 57% |
-| String | 42 | 30% |
-| Hash Table | 36 | 26% |
-| Two Pointers | 26 | 19% |
-| Math | 24 | 17% |
-| Sorting | 20 | 14% |
-| Binary Search | 15 | 11% |
+| Array | 81 | 55% |
+| String | 43 | 29% |
+| Hash Table | 37 | 25% |
+| Math | 30 | 20% |
+| Two Pointers | 26 | 18% |
+| Sorting | 21 | 14% |
+| Binary Search | 17 | 12% |
 | Stack | 14 | 10% |
-| Matrix | 11 | 8% |
-| Simulation | 11 | 8% |
+| Matrix | 11 | 7% |
+| Simulation | 11 | 7% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 77 |
-| [Binary Search](Topics/binary-search/) | 15 |
+| [Array](Topics/array/) | 81 |
+| [Binary Search](Topics/binary-search/) | 17 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 2 |
 | [Binary Tree](Topics/binary-tree/) | 2 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 6 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 7 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
 | [Brainteaser](Topics/brainteaser/) | 1 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Bucket Sort](Topics/bucket-sort/) | 2 |
 | [Counting](Topics/counting/) | 9 |
+| [Counting Sort](Topics/counting-sort/) | 1 |
 | [Design](Topics/design/) | 4 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 7 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 6 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 7 |
 | [Enumeration](Topics/enumeration/) | 3 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 4 |
 | [Game Theory](Topics/game-theory/) | 1 |
 | [Geometry](Topics/geometry/) | 1 |
 | [Greedy](Topics/greedy/) | 2 |
 | [Hash Function](Topics/hash-function/) | 1 |
-| [Hash Table](Topics/hash-table/) | 36 |
+| [Hash Table](Topics/hash-table/) | 37 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 6 |
 | [K-D Tree](Topics/k-d-tree/) | 1 |
 | [Linked List](Topics/linked-list/) | 8 |
-| [Math](Topics/math/) | 24 |
-| [Matrix](Topics/matrix/) | 10 |
+| [Math](Topics/math/) | 30 |
+| [Matrix](Topics/matrix/) | 11 |
 | [Merge Sort](Topics/merge-sort/) | 1 |
 | [Minimax](Topics/minimax-algorithm/) | 1 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 3 |
@@ -84,16 +85,17 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 | [Pigeonhole Principle](Topics/pigeonhole-principle/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 8 |
 | [Primality Test](Topics/primality-test/) | 1 |
+| [Prime Number Sieve](Topics/prime-number-sieve/) | 1 |
 | [Queue](Topics/queue/) | 3 |
 | [Quickselect](Topics/quickselect/) | 3 |
 | [Quicksort](Topics/quicksort/) | 1 |
-| [Recursion](Topics/recursion/) | 4 |
+| [Recursion](Topics/recursion/) | 6 |
 | [Sieve Theory](Topics/sieve-theory/) | 1 |
 | [Simulation](Topics/simulation/) | 11 |
-| [Sliding Window](Topics/sliding-window/) | 6 |
-| [Sorting](Topics/sorting/) | 20 |
+| [Sliding Window](Topics/sliding-window/) | 7 |
+| [Sorting](Topics/sorting/) | 21 |
 | [Stack](Topics/stack/) | 14 |
-| [String](Topics/string/) | 42 |
+| [String](Topics/string/) | 43 |
 | [Ternary Search](Topics/ternary-search/) | 1 |
 | [Tree](Topics/tree/) | 2 |
 | [Trie](Topics/trie/) | 1 |
