@@ -5,7 +5,7 @@
     "name": "Queue",
     "tagId": "34"
   },
-  "updatedAt": "2026-12-13T16:58:59.680Z",
+  "updatedAt": "2026-12-13T17:01:34.311Z",
   "problems": [
     {
       "frontendId": "225",
@@ -23,7 +23,7 @@
           "filename": "0225-implement-stack-using-queues.cpp",
           "path": "0225-implement-stack-using-queues/0225-implement-stack-using-queues.cpp",
           "sha": "cd2cdd90ff22765d9fd237224690d4120ec06faf",
-          "lastSyncedAt": "2026-12-09T05:27:28.880Z"
+          "lastSyncedAt": "2026-12-13T17:01:34.311Z"
         }
       ]
     },
