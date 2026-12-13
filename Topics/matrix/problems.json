@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-13T17:02:43.065Z",
+  "updatedAt": "2026-12-13T17:03:13.424Z",
   "problems": [
     {
       "frontendId": "48",
@@ -184,6 +184,26 @@
           "path": "1672-richest-customer-wealth/1672-richest-customer-wealth.cpp",
           "sha": "b7cb8554967a88ac041242d3c6092cbaa6e568ac",
           "lastSyncedAt": "2026-12-09T05:41:25.599Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2643",
+      "title": "Row With Maximum Ones",
+      "slug": "row-with-maximum-ones",
+      "problemName": "2643-row-with-maximum-ones",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/row-with-maximum-ones/",
+      "folderPath": "2643-row-with-maximum-ones/",
+      "readmePath": "2643-row-with-maximum-ones/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2643-row-with-maximum-ones.cpp",
+          "path": "2643-row-with-maximum-ones/2643-row-with-maximum-ones.cpp",
+          "sha": "4a68c2036d714d8c13eaf97b003e64087ef94d54",
+          "lastSyncedAt": "2026-12-13T17:03:13.424Z"
         }
       ]
     },
