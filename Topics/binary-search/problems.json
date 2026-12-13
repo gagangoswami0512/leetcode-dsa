@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-13T17:02:43.065Z",
+  "updatedAt": "2026-12-13T17:08:52.981Z",
   "problems": [
     {
       "frontendId": "34",
@@ -224,6 +224,26 @@
           "path": "0378-kth-smallest-element-in-a-sorted-matrix/0378-kth-smallest-element-in-a-sorted-matrix.cpp",
           "sha": "9d7179e36b3dc30487ed109c2bb9f61fd7ca5773",
           "lastSyncedAt": "2026-12-13T17:01:43.320Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "704",
+      "title": "Binary Search",
+      "slug": "binary-search",
+      "problemName": "0704-binary-search",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/binary-search/",
+      "folderPath": "0704-binary-search/",
+      "readmePath": "0704-binary-search/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0704-binary-search.cpp",
+          "path": "0704-binary-search/0704-binary-search.cpp",
+          "sha": "27511cf6c534c18af3ce2598465b6d0ad8994d1e",
+          "lastSyncedAt": "2026-12-13T17:08:52.981Z"
         }
       ]
     },
