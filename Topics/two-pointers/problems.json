@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-13T13:11:58.798Z",
+  "updatedAt": "2026-12-13T13:15:40.296Z",
   "problems": [
     {
       "frontendId": "16",
@@ -284,6 +284,26 @@
           "path": "0283-move-zeroes/0283-move-zeroes.cpp",
           "sha": "fa2d99016e5b7846c8291c23d9018135c0f2f92e",
           "lastSyncedAt": "2026-12-09T05:25:35.323Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "287",
+      "title": "Find the Duplicate Number",
+      "slug": "find-the-duplicate-number",
+      "problemName": "0287-find-the-duplicate-number",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-duplicate-number/",
+      "folderPath": "0287-find-the-duplicate-number/",
+      "readmePath": "0287-find-the-duplicate-number/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0287-find-the-duplicate-number.cpp",
+          "path": "0287-find-the-duplicate-number/0287-find-the-duplicate-number.cpp",
+          "sha": "f1655e04d61782ef6329a4bc367ba768ae58244e",
+          "lastSyncedAt": "2026-12-13T13:15:40.296Z"
         }
       ]
     },
