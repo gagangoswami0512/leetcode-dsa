@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-13T17:09:40.068Z",
+  "updatedAt": "2026-12-13T17:09:49.073Z",
   "problems": [
     {
       "frontendId": "9",
@@ -424,6 +424,26 @@
           "path": "2396-strictly-palindromic-number/2396-strictly-palindromic-number.cpp",
           "sha": "b9e2b01975d80110b65d0575b48687a1862c72dc",
           "lastSyncedAt": "2026-12-13T17:06:54.260Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2469",
+      "title": "Convert the Temperature",
+      "slug": "convert-the-temperature",
+      "problemName": "2469-convert-the-temperature",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/convert-the-temperature/",
+      "folderPath": "2469-convert-the-temperature/",
+      "readmePath": "2469-convert-the-temperature/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2469-convert-the-temperature.cpp",
+          "path": "2469-convert-the-temperature/2469-convert-the-temperature.cpp",
+          "sha": "3656cdbbd9da64f32b16ec40280595d178c462f9",
+          "lastSyncedAt": "2026-12-13T17:09:49.073Z"
         }
       ]
     },
