@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-13T17:06:46.324Z",
+  "updatedAt": "2026-12-13T17:06:54.260Z",
   "problems": [
     {
       "frontendId": "9",
@@ -383,7 +383,7 @@
           "filename": "2396-strictly-palindromic-number.cpp",
           "path": "2396-strictly-palindromic-number/2396-strictly-palindromic-number.cpp",
           "sha": "b9e2b01975d80110b65d0575b48687a1862c72dc",
-          "lastSyncedAt": "2026-12-09T05:39:53.921Z"
+          "lastSyncedAt": "2026-12-13T17:06:54.260Z"
         }
       ]
     },
