@@ -6,7 +6,7 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 137 | 93 | 44 | 0 |
+| 138 | 93 | 45 | 0 |
 
 ## Activity
 
@@ -29,19 +29,19 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 | 2026-12-08 | 1 |
 | 2026-12-10 | 4 |
 | 2026-12-12 | 2 |
-| 2026-12-13 | 1 |
+| 2026-12-13 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 77 | 56% |
-| String | 42 | 31% |
+| Array | 78 | 57% |
+| String | 42 | 30% |
 | Hash Table | 36 | 26% |
-| Two Pointers | 25 | 18% |
-| Math | 24 | 18% |
-| Sorting | 20 | 15% |
-| Binary Search | 14 | 10% |
+| Two Pointers | 26 | 19% |
+| Math | 24 | 17% |
+| Sorting | 20 | 14% |
+| Binary Search | 15 | 11% |
 | Stack | 14 | 10% |
 | Matrix | 11 | 8% |
 | Simulation | 11 | 8% |
@@ -50,11 +50,11 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 76 |
-| [Binary Search](Topics/binary-search/) | 14 |
+| [Array](Topics/array/) | 77 |
+| [Binary Search](Topics/binary-search/) | 15 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 2 |
 | [Binary Tree](Topics/binary-tree/) | 2 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 5 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 6 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
 | [Brainteaser](Topics/brainteaser/) | 1 |
@@ -65,7 +65,7 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 | [Divide and Conquer](Topics/divide-and-conquer/) | 7 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 6 |
 | [Enumeration](Topics/enumeration/) | 3 |
-| [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 3 |
+| [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 4 |
 | [Game Theory](Topics/game-theory/) | 1 |
 | [Geometry](Topics/geometry/) | 1 |
 | [Greedy](Topics/greedy/) | 2 |
@@ -81,6 +81,7 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 | [Monotonic Stack](Topics/monotonic-stack/) | 3 |
 | [Newton's Method](Topics/newtons-method/) | 1 |
 | [Number Theory](Topics/number-theory/) | 2 |
+| [Pigeonhole Principle](Topics/pigeonhole-principle/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 8 |
 | [Primality Test](Topics/primality-test/) | 1 |
 | [Queue](Topics/queue/) | 3 |
@@ -96,7 +97,7 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 | [Ternary Search](Topics/ternary-search/) | 1 |
 | [Tree](Topics/tree/) | 2 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 25 |
+| [Two Pointers](Topics/two-pointers/) | 26 |
 | [Union-Find](Topics/union-find/) | 1 |
 | [Zero-Sum Game](Topics/zero-sum-game/) | 1 |
 <!---LeetHub Summary End-->
