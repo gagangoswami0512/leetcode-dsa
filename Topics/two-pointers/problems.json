@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-13T16:57:23.555Z",
+  "updatedAt": "2026-12-13T16:58:03.112Z",
   "problems": [
     {
       "frontendId": "16",
@@ -363,7 +363,7 @@
           "filename": "0349-intersection-of-two-arrays.cpp",
           "path": "0349-intersection-of-two-arrays/0349-intersection-of-two-arrays.cpp",
           "sha": "c27a9d54c64f8e4ee0ad3d758f79d40f40c6774b",
-          "lastSyncedAt": "2026-12-09T05:23:31.314Z"
+          "lastSyncedAt": "2026-12-13T16:58:03.112Z"
         }
       ]
     },
