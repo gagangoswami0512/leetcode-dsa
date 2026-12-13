@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-13T17:07:54.825Z",
+  "updatedAt": "2026-12-13T17:08:11.564Z",
   "problems": [
     {
       "frontendId": "14",
@@ -643,7 +643,7 @@
           "filename": "1784-check-if-binary-string-has-at-most-one-segment-of-ones.cpp",
           "path": "1784-check-if-binary-string-has-at-most-one-segment-of-ones/1784-check-if-binary-string-has-at-most-one-segment-of-ones.cpp",
           "sha": "c93060b8a266fca80e563a1004fee601c34fbf43",
-          "lastSyncedAt": "2026-12-09T05:42:42.398Z"
+          "lastSyncedAt": "2026-12-13T17:08:11.564Z"
         }
       ]
     },
