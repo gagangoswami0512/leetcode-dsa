@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-13T17:05:31.044Z",
+  "updatedAt": "2026-12-13T17:05:37.089Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1283,7 +1283,7 @@
           "filename": "1662-check-if-two-string-arrays-are-equivalent.cpp",
           "path": "1662-check-if-two-string-arrays-are-equivalent/1662-check-if-two-string-arrays-are-equivalent.cpp",
           "sha": "60eea560d76c11f104190081ec714f435b5844f1",
-          "lastSyncedAt": "2026-12-09T05:37:29.154Z"
+          "lastSyncedAt": "2026-12-13T17:05:37.089Z"
         }
       ]
     },
