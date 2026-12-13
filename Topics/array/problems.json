@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-13T17:09:21.119Z",
+  "updatedAt": "2026-12-13T17:09:40.068Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1524,6 +1524,26 @@
           "path": "2418-sort-the-people/2418-sort-the-people.cpp",
           "sha": "a4800c14a6ad3f47ea812d4174fdb62d2aa0080e",
           "lastSyncedAt": "2026-12-13T16:19:11.945Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2535",
+      "title": "Difference Between Element Sum and Digit Sum of an Array",
+      "slug": "difference-between-element-sum-and-digit-sum-of-an-array",
+      "problemName": "2535-difference-between-element-sum-and-digit-sum-of-an-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/difference-between-element-sum-and-digit-sum-of-an-array/",
+      "folderPath": "2535-difference-between-element-sum-and-digit-sum-of-an-array/",
+      "readmePath": "2535-difference-between-element-sum-and-digit-sum-of-an-array/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2535-difference-between-element-sum-and-digit-sum-of-an-array.cpp",
+          "path": "2535-difference-between-element-sum-and-digit-sum-of-an-array/2535-difference-between-element-sum-and-digit-sum-of-an-array.cpp",
+          "sha": "54f777edcc4216e3540e16a4fcde1373d5d5917b",
+          "lastSyncedAt": "2026-12-13T17:09:40.068Z"
         }
       ]
     },
