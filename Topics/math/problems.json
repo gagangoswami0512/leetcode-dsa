@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-13T17:09:03.300Z",
+  "updatedAt": "2026-12-13T17:09:12.918Z",
   "problems": [
     {
       "frontendId": "9",
@@ -44,6 +44,26 @@
           "path": "0048-rotate-image/0048-rotate-image.cpp",
           "sha": "5d299959bc4d46c07967b9eab01cb7f6a37d3df0",
           "lastSyncedAt": "2026-12-13T17:01:55.288Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "50",
+      "title": "Pow(x, n)",
+      "slug": "powx-n",
+      "problemName": "0050-powx-n",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/powx-n/",
+      "folderPath": "0050-powx-n/",
+      "readmePath": "0050-powx-n/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0050-powx-n.cpp",
+          "path": "0050-powx-n/0050-powx-n.cpp",
+          "sha": "11ae634b5c8585064d86f1184b98827354941601",
+          "lastSyncedAt": "2026-12-13T17:09:12.918Z"
         }
       ]
     },
