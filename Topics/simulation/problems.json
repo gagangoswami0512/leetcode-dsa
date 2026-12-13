@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-13T17:03:50.702Z",
+  "updatedAt": "2026-12-13T17:04:45.487Z",
   "problems": [
     {
       "frontendId": "54",
@@ -103,7 +103,7 @@
           "filename": "0682-baseball-game.cpp",
           "path": "0682-baseball-game/0682-baseball-game.cpp",
           "sha": "3f4500f03ab603d84705530b4552343888fb2031",
-          "lastSyncedAt": "2026-12-09T05:35:39.960Z"
+          "lastSyncedAt": "2026-12-13T17:04:45.487Z"
         }
       ]
     },
