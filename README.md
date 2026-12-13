@@ -6,17 +6,16 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 136 | 93 | 43 | 0 |
+| 137 | 93 | 44 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 4 days | 93 |
+| 2 days | 4 days | 94 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-02 | 1 |
 | 2026-11-03 | 2 |
 | 2026-11-04 | 1 |
 | 2026-11-09 | 1 |
@@ -30,16 +29,17 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 | 2026-12-08 | 1 |
 | 2026-12-10 | 4 |
 | 2026-12-12 | 2 |
+| 2026-12-13 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 77 | 57% |
+| Array | 77 | 56% |
 | String | 42 | 31% |
-| Hash Table | 35 | 26% |
+| Hash Table | 36 | 26% |
+| Two Pointers | 25 | 18% |
 | Math | 24 | 18% |
-| Two Pointers | 24 | 18% |
 | Sorting | 20 | 15% |
 | Binary Search | 14 | 10% |
 | Stack | 14 | 10% |
@@ -65,15 +65,15 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 | [Divide and Conquer](Topics/divide-and-conquer/) | 7 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 6 |
 | [Enumeration](Topics/enumeration/) | 3 |
-| [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 2 |
+| [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 3 |
 | [Game Theory](Topics/game-theory/) | 1 |
 | [Geometry](Topics/geometry/) | 1 |
 | [Greedy](Topics/greedy/) | 2 |
 | [Hash Function](Topics/hash-function/) | 1 |
-| [Hash Table](Topics/hash-table/) | 35 |
+| [Hash Table](Topics/hash-table/) | 36 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 6 |
 | [K-D Tree](Topics/k-d-tree/) | 1 |
-| [Linked List](Topics/linked-list/) | 7 |
+| [Linked List](Topics/linked-list/) | 8 |
 | [Math](Topics/math/) | 24 |
 | [Matrix](Topics/matrix/) | 10 |
 | [Merge Sort](Topics/merge-sort/) | 1 |
@@ -96,7 +96,7 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 | [Ternary Search](Topics/ternary-search/) | 1 |
 | [Tree](Topics/tree/) | 2 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 24 |
+| [Two Pointers](Topics/two-pointers/) | 25 |
 | [Union-Find](Topics/union-find/) | 1 |
 | [Zero-Sum Game](Topics/zero-sum-game/) | 1 |
 <!---LeetHub Summary End-->
