@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-13T17:04:32.175Z",
+  "updatedAt": "2026-12-13T17:05:02.070Z",
   "problems": [
     {
       "frontendId": "14",
@@ -483,7 +483,7 @@
           "filename": "0551-student-attendance-record-i.cpp",
           "path": "0551-student-attendance-record-i/0551-student-attendance-record-i.cpp",
           "sha": "80202268467f0fd3f7e05aef68536288859c6051",
-          "lastSyncedAt": "2026-12-09T05:36:13.729Z"
+          "lastSyncedAt": "2026-12-13T17:05:02.070Z"
         }
       ]
     },
