@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-13T17:07:25.637Z",
+  "updatedAt": "2026-12-13T17:07:28.907Z",
   "problems": [
     {
       "frontendId": "14",
@@ -443,7 +443,7 @@
           "filename": "0520-detect-capital.cpp",
           "path": "0520-detect-capital/0520-detect-capital.cpp",
           "sha": "d4dc3801b330a96356568b2b01472dc4b95f9ed9",
-          "lastSyncedAt": "2026-12-09T05:41:10.133Z"
+          "lastSyncedAt": "2026-12-13T17:07:28.907Z"
         }
       ]
     },
