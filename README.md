@@ -6,7 +6,7 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 147 | 100 | 47 | 0 |
+| 148 | 100 | 48 | 0 |
 
 ## Activity
 
@@ -29,20 +29,20 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 | 2026-12-07 | 2 |
 | 2026-12-10 | 4 |
 | 2026-12-12 | 2 |
-| 2026-12-13 | 2 |
+| 2026-12-13 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 81 | 55% |
+| Array | 82 | 55% |
 | String | 43 | 29% |
-| Hash Table | 37 | 25% |
+| Hash Table | 38 | 26% |
 | Math | 30 | 20% |
 | Two Pointers | 26 | 18% |
 | Sorting | 21 | 14% |
-| Binary Search | 17 | 12% |
-| Stack | 14 | 10% |
+| Binary Search | 17 | 11% |
+| Stack | 14 | 9% |
 | Matrix | 11 | 7% |
 | Simulation | 11 | 7% |
 
@@ -50,7 +50,7 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 81 |
+| [Array](Topics/array/) | 82 |
 | [Binary Search](Topics/binary-search/) | 17 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 2 |
 | [Binary Tree](Topics/binary-tree/) | 2 |
@@ -71,7 +71,7 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 | [Geometry](Topics/geometry/) | 1 |
 | [Greedy](Topics/greedy/) | 2 |
 | [Hash Function](Topics/hash-function/) | 1 |
-| [Hash Table](Topics/hash-table/) | 37 |
+| [Hash Table](Topics/hash-table/) | 38 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 6 |
 | [K-D Tree](Topics/k-d-tree/) | 1 |
 | [Linked List](Topics/linked-list/) | 8 |
@@ -92,7 +92,7 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 | [Recursion](Topics/recursion/) | 6 |
 | [Sieve Theory](Topics/sieve-theory/) | 1 |
 | [Simulation](Topics/simulation/) | 11 |
-| [Sliding Window](Topics/sliding-window/) | 7 |
+| [Sliding Window](Topics/sliding-window/) | 8 |
 | [Sorting](Topics/sorting/) | 21 |
 | [Stack](Topics/stack/) | 14 |
 | [String](Topics/string/) | 43 |
