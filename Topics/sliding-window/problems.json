@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-14T17:35:18.224Z",
+  "updatedAt": "2026-12-14T17:36:09.408Z",
   "problems": [
     {
       "frontendId": "209",
@@ -163,7 +163,7 @@
           "filename": "1493-longest-subarray-of-1s-after-deleting-one-element.cpp",
           "path": "1493-longest-subarray-of-1s-after-deleting-one-element/1493-longest-subarray-of-1s-after-deleting-one-element.cpp",
           "sha": "d8f7a03e031905552890f35eb939ac2427c3e309",
-          "lastSyncedAt": "2026-12-13T16:16:57.351Z"
+          "lastSyncedAt": "2026-12-14T17:36:09.408Z"
         }
       ]
     }
