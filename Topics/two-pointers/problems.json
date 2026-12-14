@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-14T17:36:53.753Z",
+  "updatedAt": "2026-12-14T17:36:58.322Z",
   "problems": [
     {
       "frontendId": "16",
@@ -423,7 +423,7 @@
           "filename": "0876-middle-of-the-linked-list.cpp",
           "path": "0876-middle-of-the-linked-list/0876-middle-of-the-linked-list.cpp",
           "sha": "83079c916503db557a27005ec46ec7aa72ed508e",
-          "lastSyncedAt": "2026-12-13T16:17:42.016Z"
+          "lastSyncedAt": "2026-12-14T17:36:58.322Z"
         }
       ]
     },
