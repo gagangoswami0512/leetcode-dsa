@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-15T18:13:02.897Z",
+  "updatedAt": "2026-12-15T18:13:17.582Z",
   "problems": [
     {
       "frontendId": "16",
@@ -503,7 +503,7 @@
           "filename": "2396-strictly-palindromic-number.cpp",
           "path": "2396-strictly-palindromic-number/2396-strictly-palindromic-number.cpp",
           "sha": "b9e2b01975d80110b65d0575b48687a1862c72dc",
-          "lastSyncedAt": "2026-12-13T17:06:54.260Z"
+          "lastSyncedAt": "2026-12-15T18:13:17.582Z"
         }
       ]
     },
