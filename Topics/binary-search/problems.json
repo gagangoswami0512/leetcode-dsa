@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-15T18:35:16.344Z",
+  "updatedAt": "2026-12-15T18:35:22.774Z",
   "problems": [
     {
       "frontendId": "34",
@@ -223,7 +223,7 @@
           "filename": "0367-valid-perfect-square.cpp",
           "path": "0367-valid-perfect-square/0367-valid-perfect-square.cpp",
           "sha": "90a2a96eaba222ef0d54b248d43204201fa032d3",
-          "lastSyncedAt": "2026-12-15T18:15:09.137Z"
+          "lastSyncedAt": "2026-12-15T18:35:22.774Z"
         }
       ]
     },
