@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-15T18:07:59.325Z",
+  "updatedAt": "2026-12-15T18:09:48.157Z",
   "problems": [
     {
       "frontendId": "54",
@@ -203,7 +203,7 @@
           "filename": "2149-rearrange-array-elements-by-sign.cpp",
           "path": "2149-rearrange-array-elements-by-sign/2149-rearrange-array-elements-by-sign.cpp",
           "sha": "b1101409855c39d4edc381280b7f3461cf836b57",
-          "lastSyncedAt": "2026-12-13T17:03:18.745Z"
+          "lastSyncedAt": "2026-12-15T18:09:48.157Z"
         }
       ]
     },
