@@ -5,7 +5,7 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-12-15T17:59:21.290Z",
+  "updatedAt": "2026-12-15T18:09:56.647Z",
   "problems": [
     {
       "frontendId": "50",
@@ -123,7 +123,7 @@
           "filename": "0394-decode-string.cpp",
           "path": "0394-decode-string/0394-decode-string.cpp",
           "sha": "a79ac600d952a0e522bc134f3ecf03edae3d71d6",
-          "lastSyncedAt": "2026-12-13T17:03:28.359Z"
+          "lastSyncedAt": "2026-12-15T18:09:56.647Z"
         }
       ]
     }
