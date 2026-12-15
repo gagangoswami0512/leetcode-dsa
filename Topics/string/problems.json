@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-15T18:00:12.081Z",
+  "updatedAt": "2026-12-15T18:00:43.891Z",
   "problems": [
     {
       "frontendId": "3",
@@ -623,7 +623,7 @@
           "filename": "1456-maximum-number-of-vowels-in-a-substring-of-given-length.cpp",
           "path": "1456-maximum-number-of-vowels-in-a-substring-of-given-length/1456-maximum-number-of-vowels-in-a-substring-of-given-length.cpp",
           "sha": "cc873d751e3ae4fddf39e5b95ce61e283a8ce7f2",
-          "lastSyncedAt": "2026-12-14T17:37:58.886Z"
+          "lastSyncedAt": "2026-12-15T18:00:43.891Z"
         }
       ]
     },
