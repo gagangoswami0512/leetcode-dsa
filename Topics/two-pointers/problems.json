@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-15T18:19:39.728Z",
+  "updatedAt": "2026-12-15T18:19:53.847Z",
   "problems": [
     {
       "frontendId": "16",
@@ -523,7 +523,7 @@
           "filename": "3884-first-matching-character-from-both-ends.cpp",
           "path": "3884-first-matching-character-from-both-ends/3884-first-matching-character-from-both-ends.cpp",
           "sha": "0b356586fbe9ed840ed0a458fb3be2eb73c2b5a7",
-          "lastSyncedAt": "2026-12-15T17:59:58.116Z"
+          "lastSyncedAt": "2026-12-15T18:19:53.847Z"
         }
       ]
     }
