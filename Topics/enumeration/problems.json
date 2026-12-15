@@ -5,7 +5,7 @@
     "name": "Enumeration",
     "tagId": "61066"
   },
-  "updatedAt": "2026-12-13T17:08:28.974Z",
+  "updatedAt": "2026-12-15T18:13:34.358Z",
   "problems": [
     {
       "frontendId": "204",
@@ -43,7 +43,7 @@
           "filename": "2309-greatest-english-letter-in-upper-and-lower-case.cpp",
           "path": "2309-greatest-english-letter-in-upper-and-lower-case/2309-greatest-english-letter-in-upper-and-lower-case.cpp",
           "sha": "2529621b660250f47bc0862fcb159e6c149e68b4",
-          "lastSyncedAt": "2026-12-13T17:07:11.605Z"
+          "lastSyncedAt": "2026-12-15T18:13:34.358Z"
         }
       ]
     },
