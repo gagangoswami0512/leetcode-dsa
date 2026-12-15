@@ -5,7 +5,7 @@
     "name": "Monotonic Stack",
     "tagId": "61054"
   },
-  "updatedAt": "2026-12-15T18:11:29.876Z",
+  "updatedAt": "2026-12-15T18:29:12.077Z",
   "problems": [
     {
       "frontendId": "496",
@@ -63,7 +63,7 @@
           "filename": "0739-daily-temperatures.cpp",
           "path": "0739-daily-temperatures/0739-daily-temperatures.cpp",
           "sha": "f3492ac8e140aea1568e969d249ce19135c6216b",
-          "lastSyncedAt": "2026-12-15T18:08:54.075Z"
+          "lastSyncedAt": "2026-12-15T18:29:12.077Z"
         }
       ]
     }
