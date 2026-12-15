@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-15T18:22:27.101Z",
+  "updatedAt": "2026-12-15T18:23:13.920Z",
   "problems": [
     {
       "frontendId": "3",
@@ -83,7 +83,7 @@
           "filename": "0049-group-anagrams.cpp",
           "path": "0049-group-anagrams/0049-group-anagrams.cpp",
           "sha": "3270afac2a2819abd3e66898b6a56a0854d004ec",
-          "lastSyncedAt": "2026-12-15T18:03:10.721Z"
+          "lastSyncedAt": "2026-12-15T18:23:13.920Z"
         }
       ]
     },
