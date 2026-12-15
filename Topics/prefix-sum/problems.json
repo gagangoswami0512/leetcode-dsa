@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-15T18:01:58.231Z",
+  "updatedAt": "2026-12-15T18:11:42.848Z",
   "problems": [
     {
       "frontendId": "209",
@@ -103,7 +103,7 @@
           "filename": "0724-find-pivot-index.cpp",
           "path": "0724-find-pivot-index/0724-find-pivot-index.cpp",
           "sha": "c01c2250d5ba34249266c6e976f5025163acf82b",
-          "lastSyncedAt": "2026-12-13T17:05:18.761Z"
+          "lastSyncedAt": "2026-12-15T18:11:42.848Z"
         }
       ]
     },
