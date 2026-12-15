@@ -5,7 +5,7 @@
     "name": "Quickselect",
     "tagId": "61069"
   },
-  "updatedAt": "2026-12-15T18:02:52.730Z",
+  "updatedAt": "2026-12-15T18:03:20.668Z",
   "problems": [
     {
       "frontendId": "215",
@@ -43,7 +43,7 @@
           "filename": "0347-top-k-frequent-elements.cpp",
           "path": "0347-top-k-frequent-elements/0347-top-k-frequent-elements.cpp",
           "sha": "b859e64d2d59c165705d9aa9466ca695de85ce59",
-          "lastSyncedAt": "2026-12-13T16:56:34.401Z"
+          "lastSyncedAt": "2026-12-15T18:03:20.668Z"
         }
       ]
     },
