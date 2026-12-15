@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-15T18:04:45.131Z",
+  "updatedAt": "2026-12-15T18:05:06.036Z",
   "problems": [
     {
       "frontendId": "16",
@@ -343,7 +343,7 @@
           "filename": "0345-reverse-vowels-of-a-string.cpp",
           "path": "0345-reverse-vowels-of-a-string/0345-reverse-vowels-of-a-string.cpp",
           "sha": "d65fe9fdce647c907c48353cdc4b2a201d218d87",
-          "lastSyncedAt": "2026-12-13T16:58:23.737Z"
+          "lastSyncedAt": "2026-12-15T18:05:06.036Z"
         }
       ]
     },
