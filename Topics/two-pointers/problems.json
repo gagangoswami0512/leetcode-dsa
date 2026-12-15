@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-15T18:10:41.973Z",
+  "updatedAt": "2026-12-15T18:12:31.283Z",
   "problems": [
     {
       "frontendId": "16",
@@ -103,7 +103,7 @@
           "filename": "0125-valid-palindrome.cpp",
           "path": "0125-valid-palindrome/0125-valid-palindrome.cpp",
           "sha": "21865259361e51f03956e529ce114910dc874d93",
-          "lastSyncedAt": "2026-12-13T17:06:06.551Z"
+          "lastSyncedAt": "2026-12-15T18:12:31.283Z"
         }
       ]
     },
