@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-15T18:27:16.818Z",
+  "updatedAt": "2026-12-15T18:27:39.590Z",
   "problems": [
     {
       "frontendId": "16",
@@ -203,7 +203,7 @@
           "filename": "0167-two-sum-ii-input-array-is-sorted.cpp",
           "path": "0167-two-sum-ii-input-array-is-sorted/0167-two-sum-ii-input-array-is-sorted.cpp",
           "sha": "bf4003175ad787a7a28a66c857d339406ff91626",
-          "lastSyncedAt": "2026-12-15T18:07:24.299Z"
+          "lastSyncedAt": "2026-12-15T18:27:39.590Z"
         }
       ]
     },
