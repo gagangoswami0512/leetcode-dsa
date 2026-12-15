@@ -12,7 +12,7 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 4 days | 100 |
+| 0 days | 4 days | 100 |
 
 | Date | Problems |
 | --- | ---: |
