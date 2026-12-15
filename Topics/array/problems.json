@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-15T17:58:34.860Z",
+  "updatedAt": "2026-12-15T17:59:02.514Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1283,7 +1283,7 @@
           "filename": "1493-longest-subarray-of-1s-after-deleting-one-element.cpp",
           "path": "1493-longest-subarray-of-1s-after-deleting-one-element/1493-longest-subarray-of-1s-after-deleting-one-element.cpp",
           "sha": "d8f7a03e031905552890f35eb939ac2427c3e309",
-          "lastSyncedAt": "2026-12-14T17:36:09.408Z"
+          "lastSyncedAt": "2026-12-15T17:59:02.514Z"
         }
       ]
     },
