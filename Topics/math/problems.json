@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-15T18:15:09.137Z",
+  "updatedAt": "2026-12-15T18:15:14.018Z",
   "problems": [
     {
       "frontendId": "7",
@@ -83,7 +83,7 @@
           "filename": "0050-powx-n.cpp",
           "path": "0050-powx-n/0050-powx-n.cpp",
           "sha": "11ae634b5c8585064d86f1184b98827354941601",
-          "lastSyncedAt": "2026-12-13T17:09:12.918Z"
+          "lastSyncedAt": "2026-12-15T18:15:14.018Z"
         }
       ]
     },
