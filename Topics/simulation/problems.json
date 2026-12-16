@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-16T19:33:43.994Z",
+  "updatedAt": "2026-12-16T19:34:37.057Z",
   "problems": [
     {
       "frontendId": "54",
@@ -143,7 +143,7 @@
           "filename": "0867-transpose-matrix.cpp",
           "path": "0867-transpose-matrix/0867-transpose-matrix.cpp",
           "sha": "4967098fa85ce911ae9f80ca05c6a863888e3aad",
-          "lastSyncedAt": "2026-12-15T18:26:26.442Z"
+          "lastSyncedAt": "2026-12-16T19:34:37.057Z"
         }
       ]
     },
