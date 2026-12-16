@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-15T18:35:22.774Z",
+  "updatedAt": "2026-12-16T19:27:39.682Z",
   "problems": [
     {
       "frontendId": "34",
@@ -183,7 +183,7 @@
           "filename": "0287-find-the-duplicate-number.cpp",
           "path": "0287-find-the-duplicate-number/0287-find-the-duplicate-number.cpp",
           "sha": "f1655e04d61782ef6329a4bc367ba768ae58244e",
-          "lastSyncedAt": "2026-12-15T18:18:28.935Z"
+          "lastSyncedAt": "2026-12-16T19:27:39.682Z"
         }
       ]
     },
