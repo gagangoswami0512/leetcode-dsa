@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-16T19:37:43.611Z",
+  "updatedAt": "2026-12-16T19:39:28.714Z",
   "problems": [
     {
       "frontendId": "1",
@@ -463,7 +463,7 @@
           "filename": "0496-next-greater-element-i.cpp",
           "path": "0496-next-greater-element-i/0496-next-greater-element-i.cpp",
           "sha": "f7a0aec0644986efa3cb0d0c54ce9d1d0352961f",
-          "lastSyncedAt": "2026-12-15T18:31:50.741Z"
+          "lastSyncedAt": "2026-12-16T19:39:28.714Z"
         }
       ]
     },
