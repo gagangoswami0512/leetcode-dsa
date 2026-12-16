@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-16T19:28:53.479Z",
+  "updatedAt": "2026-12-16T19:29:06.195Z",
   "problems": [
     {
       "frontendId": "16",
@@ -383,7 +383,7 @@
           "filename": "0392-is-subsequence.cpp",
           "path": "0392-is-subsequence/0392-is-subsequence.cpp",
           "sha": "c278868a0ee8cf48eec7bf24d1cbb8b5b297b401",
-          "lastSyncedAt": "2026-12-15T18:20:07.470Z"
+          "lastSyncedAt": "2026-12-16T19:29:06.195Z"
         }
       ]
     },
