@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-16T19:27:32.622Z",
+  "updatedAt": "2026-12-16T19:28:58.213Z",
   "problems": [
     {
       "frontendId": "1",
@@ -683,7 +683,7 @@
           "filename": "2215-find-the-difference-of-two-arrays.cpp",
           "path": "2215-find-the-difference-of-two-arrays/2215-find-the-difference-of-two-arrays.cpp",
           "sha": "60ff250dce6664a9295e645cd54041f67ec9f75b",
-          "lastSyncedAt": "2026-12-15T18:19:59.374Z"
+          "lastSyncedAt": "2026-12-16T19:28:58.213Z"
         }
       ]
     },
