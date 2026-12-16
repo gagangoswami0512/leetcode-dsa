@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-16T19:40:42.569Z",
+  "updatedAt": "2026-12-16T19:41:12.041Z",
   "problems": [
     {
       "frontendId": "1",
@@ -663,7 +663,7 @@
           "filename": "1832-check-if-the-sentence-is-pangram.cpp",
           "path": "1832-check-if-the-sentence-is-pangram/1832-check-if-the-sentence-is-pangram.cpp",
           "sha": "dafb5bc7793f18b4896da21f4b3bac910ebc781a",
-          "lastSyncedAt": "2026-12-15T18:33:46.335Z"
+          "lastSyncedAt": "2026-12-16T19:41:12.041Z"
         }
       ]
     },
