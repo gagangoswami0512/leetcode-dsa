@@ -6,17 +6,16 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 149 | 100 | 49 | 0 |
+| 150 | 99 | 51 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 0 days | 4 days | 100 |
+| 1 days | 4 days | 101 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-03 | 2 |
 | 2026-11-04 | 1 |
 | 2026-11-09 | 1 |
 | 2026-11-12 | 1 |
@@ -30,16 +29,17 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 | 2026-12-12 | 2 |
 | 2026-12-13 | 3 |
 | 2026-12-15 | 1 |
+| 2026-12-17 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 82 | 55% |
-| String | 44 | 30% |
-| Hash Table | 39 | 26% |
+| String | 45 | 30% |
+| Hash Table | 40 | 27% |
 | Math | 30 | 20% |
-| Two Pointers | 26 | 17% |
+| Two Pointers | 27 | 18% |
 | Sorting | 21 | 14% |
 | Binary Search | 17 | 11% |
 | Stack | 14 | 9% |
@@ -71,7 +71,7 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 | [Geometry](Topics/geometry/) | 1 |
 | [Greedy](Topics/greedy/) | 2 |
 | [Hash Function](Topics/hash-function/) | 1 |
-| [Hash Table](Topics/hash-table/) | 39 |
+| [Hash Table](Topics/hash-table/) | 40 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 6 |
 | [K-D Tree](Topics/k-d-tree/) | 1 |
 | [Linked List](Topics/linked-list/) | 8 |
@@ -92,14 +92,14 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 | [Recursion](Topics/recursion/) | 6 |
 | [Sieve Theory](Topics/sieve-theory/) | 1 |
 | [Simulation](Topics/simulation/) | 11 |
-| [Sliding Window](Topics/sliding-window/) | 9 |
+| [Sliding Window](Topics/sliding-window/) | 10 |
 | [Sorting](Topics/sorting/) | 21 |
 | [Stack](Topics/stack/) | 14 |
-| [String](Topics/string/) | 44 |
+| [String](Topics/string/) | 45 |
 | [Ternary Search](Topics/ternary-search/) | 1 |
 | [Tree](Topics/tree/) | 2 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 26 |
+| [Two Pointers](Topics/two-pointers/) | 27 |
 | [Union-Find](Topics/union-find/) | 1 |
 | [Zero-Sum Game](Topics/zero-sum-game/) | 1 |
 <!---LeetHub Summary End-->
