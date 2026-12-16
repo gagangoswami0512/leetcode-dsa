@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T19:29:45.864Z",
+  "updatedAt": "2026-12-16T19:29:52.941Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1543,7 +1543,7 @@
           "filename": "2418-sort-the-people.cpp",
           "path": "2418-sort-the-people/2418-sort-the-people.cpp",
           "sha": "a4800c14a6ad3f47ea812d4174fdb62d2aa0080e",
-          "lastSyncedAt": "2026-12-15T18:21:06.050Z"
+          "lastSyncedAt": "2026-12-16T19:29:52.941Z"
         }
       ]
     },
