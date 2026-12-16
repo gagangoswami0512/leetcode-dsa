@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-16T19:43:08.694Z",
+  "updatedAt": "2026-12-16T19:43:22.258Z",
   "problems": [
     {
       "frontendId": "3",
@@ -504,6 +504,26 @@
           "path": "0551-student-attendance-record-i/0551-student-attendance-record-i.cpp",
           "sha": "80202268467f0fd3f7e05aef68536288859c6051",
           "lastSyncedAt": "2026-12-16T19:39:25.179Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "567",
+      "title": "Permutation in String",
+      "slug": "permutation-in-string",
+      "problemName": "0567-permutation-in-string",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/permutation-in-string/",
+      "folderPath": "0567-permutation-in-string/",
+      "readmePath": "0567-permutation-in-string/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0567-permutation-in-string.cpp",
+          "path": "0567-permutation-in-string/0567-permutation-in-string.cpp",
+          "sha": "89065becea1552311ceee43d61ecfa48d5b1be24",
+          "lastSyncedAt": "2026-12-16T19:43:22.258Z"
         }
       ]
     },
