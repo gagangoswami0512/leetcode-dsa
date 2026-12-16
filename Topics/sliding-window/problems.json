@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-16T19:27:09.596Z",
+  "updatedAt": "2026-12-16T19:27:26.493Z",
   "problems": [
     {
       "frontendId": "3",
@@ -123,7 +123,7 @@
           "filename": "0904-fruit-into-baskets.cpp",
           "path": "0904-fruit-into-baskets/0904-fruit-into-baskets.cpp",
           "sha": "1daeb3701b6b59e600e20c5be31ca4d489c9158a",
-          "lastSyncedAt": "2026-12-15T18:18:11.965Z"
+          "lastSyncedAt": "2026-12-16T19:27:26.493Z"
         }
       ]
     },
