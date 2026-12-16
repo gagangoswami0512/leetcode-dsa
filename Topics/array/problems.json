@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T19:39:46.725Z",
+  "updatedAt": "2026-12-16T19:39:51.883Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1423,7 +1423,7 @@
           "filename": "1967-number-of-strings-that-appear-as-substrings-in-word.cpp",
           "path": "1967-number-of-strings-that-appear-as-substrings-in-word/1967-number-of-strings-that-appear-as-substrings-in-word.cpp",
           "sha": "8630367763091b1c85230d0d70f7892efd664fbd",
-          "lastSyncedAt": "2026-12-15T18:32:16.495Z"
+          "lastSyncedAt": "2026-12-16T19:39:51.883Z"
         }
       ]
     },
