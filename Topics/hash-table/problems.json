@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-16T19:35:31.325Z",
+  "updatedAt": "2026-12-16T19:36:56.212Z",
   "problems": [
     {
       "frontendId": "1",
@@ -263,7 +263,7 @@
           "filename": "0242-valid-anagram.cpp",
           "path": "0242-valid-anagram/0242-valid-anagram.cpp",
           "sha": "50d721b84696f29a6a367b6a3a17f71981f232dc",
-          "lastSyncedAt": "2026-12-15T18:29:02.761Z"
+          "lastSyncedAt": "2026-12-16T19:36:56.212Z"
         }
       ]
     },
