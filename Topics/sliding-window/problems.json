@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-16T19:44:29.271Z",
+  "updatedAt": "2026-12-16T19:44:45.931Z",
   "problems": [
     {
       "frontendId": "3",
@@ -23,7 +23,7 @@
           "filename": "0003-longest-substring-without-repeating-characters.cpp",
           "path": "0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.cpp",
           "sha": "950abf06c0f7651436eefb09a7c799147f7a3978",
-          "lastSyncedAt": "2026-12-16T19:27:09.596Z"
+          "lastSyncedAt": "2026-12-16T19:44:45.931Z"
         }
       ]
     },
