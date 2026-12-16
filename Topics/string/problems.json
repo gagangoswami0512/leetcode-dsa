@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-16T19:28:53.479Z",
+  "updatedAt": "2026-12-16T19:29:03.845Z",
   "problems": [
     {
       "frontendId": "3",
@@ -883,7 +883,7 @@
           "filename": "3931-check-adjacent-digit-differences.cpp",
           "path": "3931-check-adjacent-digit-differences/3931-check-adjacent-digit-differences.cpp",
           "sha": "1a25b1db04a85e122dd3dbe665432bd8290cc384",
-          "lastSyncedAt": "2026-12-15T18:20:05.084Z"
+          "lastSyncedAt": "2026-12-16T19:29:03.845Z"
         }
       ]
     }
