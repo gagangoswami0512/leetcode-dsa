@@ -6,16 +6,17 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 150 | 99 | 51 | 0 |
+| 149 | 99 | 50 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 4 days | 101 |
+| 0 days | 4 days | 100 |
 
 | Date | Problems |
 | --- | ---: |
+| 2026-11-03 | 2 |
 | 2026-11-04 | 1 |
 | 2026-11-09 | 1 |
 | 2026-11-12 | 1 |
@@ -29,17 +30,16 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 | 2026-12-12 | 2 |
 | 2026-12-13 | 3 |
 | 2026-12-15 | 1 |
-| 2026-12-17 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 82 | 55% |
-| String | 45 | 30% |
-| Hash Table | 40 | 27% |
+| String | 44 | 30% |
+| Hash Table | 39 | 26% |
 | Math | 30 | 20% |
-| Two Pointers | 27 | 18% |
+| Two Pointers | 26 | 17% |
 | Sorting | 21 | 14% |
 | Binary Search | 17 | 11% |
 | Stack | 14 | 9% |
