@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-16T19:34:44.169Z",
+  "updatedAt": "2026-12-16T19:34:55.826Z",
   "problems": [
     {
       "frontendId": "1",
@@ -503,7 +503,7 @@
           "filename": "0705-design-hashset.cpp",
           "path": "0705-design-hashset/0705-design-hashset.cpp",
           "sha": "50dadf2fbd3c45626ad6266cf7626d69f8121d60",
-          "lastSyncedAt": "2026-12-15T18:26:44.892Z"
+          "lastSyncedAt": "2026-12-16T19:34:55.826Z"
         }
       ]
     },
