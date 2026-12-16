@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-16T19:34:55.826Z",
+  "updatedAt": "2026-12-16T19:35:07.858Z",
   "problems": [
     {
       "frontendId": "1",
@@ -203,7 +203,7 @@
           "filename": "0205-isomorphic-strings.cpp",
           "path": "0205-isomorphic-strings/0205-isomorphic-strings.cpp",
           "sha": "76132ca13489b1f4ab63053860c39abecf5bff8e",
-          "lastSyncedAt": "2026-12-15T18:26:57.762Z"
+          "lastSyncedAt": "2026-12-16T19:35:07.858Z"
         }
       ]
     },
