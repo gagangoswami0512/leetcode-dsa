@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-17T03:37:18.949Z",
+  "updatedAt": "2026-12-17T03:40:28.990Z",
   "problems": [
     {
       "frontendId": "34",
@@ -103,7 +103,7 @@
           "filename": "0167-two-sum-ii-input-array-is-sorted.cpp",
           "path": "0167-two-sum-ii-input-array-is-sorted/0167-two-sum-ii-input-array-is-sorted.cpp",
           "sha": "bf4003175ad787a7a28a66c857d339406ff91626",
-          "lastSyncedAt": "2026-12-17T03:16:38.895Z"
+          "lastSyncedAt": "2026-12-17T03:40:28.990Z"
         }
       ]
     },
