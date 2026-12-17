@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T03:38:03.109Z",
+  "updatedAt": "2026-12-17T03:38:16.804Z",
   "problems": [
     {
       "frontendId": "3",
@@ -63,7 +63,7 @@
           "filename": "0020-valid-parentheses.cpp",
           "path": "0020-valid-parentheses/0020-valid-parentheses.cpp",
           "sha": "e1fb4309a58899ffc3d595c7bb84d6fa9332782d",
-          "lastSyncedAt": "2026-12-17T03:14:27.821Z"
+          "lastSyncedAt": "2026-12-17T03:38:16.804Z"
         }
       ]
     },
