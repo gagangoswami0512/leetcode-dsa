@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-17T03:46:15.239Z",
+  "updatedAt": "2026-12-17T03:46:40.827Z",
   "problems": [
     {
       "frontendId": "7",
@@ -543,7 +543,7 @@
           "filename": "2769-find-the-maximum-achievable-number.cpp",
           "path": "2769-find-the-maximum-achievable-number/2769-find-the-maximum-achievable-number.cpp",
           "sha": "bda2bc8cc1bf94ae5d6d2da32b9dab77d15edac0",
-          "lastSyncedAt": "2026-12-17T03:22:23.970Z"
+          "lastSyncedAt": "2026-12-17T03:46:40.827Z"
         }
       ]
     },
