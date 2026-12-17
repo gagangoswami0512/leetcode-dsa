@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-12-17T03:10:41.228Z",
+  "updatedAt": "2026-12-17T03:32:09.502Z",
   "problems": [
     {
       "frontendId": "122",
@@ -23,7 +23,7 @@
           "filename": "0122-best-time-to-buy-and-sell-stock-ii.cpp",
           "path": "0122-best-time-to-buy-and-sell-stock-ii/0122-best-time-to-buy-and-sell-stock-ii.cpp",
           "sha": "72b0bda5b6926627e5210386dac5481311bf2323",
-          "lastSyncedAt": "2026-12-17T03:08:37.835Z"
+          "lastSyncedAt": "2026-12-17T03:32:09.502Z"
         }
       ]
     },
