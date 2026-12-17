@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-17T03:16:38.895Z",
+  "updatedAt": "2026-12-17T03:17:36.372Z",
   "problems": [
     {
       "frontendId": "34",
@@ -243,7 +243,7 @@
           "filename": "0378-kth-smallest-element-in-a-sorted-matrix.cpp",
           "path": "0378-kth-smallest-element-in-a-sorted-matrix/0378-kth-smallest-element-in-a-sorted-matrix.cpp",
           "sha": "9d7179e36b3dc30487ed109c2bb9f61fd7ca5773",
-          "lastSyncedAt": "2026-12-16T19:36:27.759Z"
+          "lastSyncedAt": "2026-12-17T03:17:36.372Z"
         }
       ]
     },
