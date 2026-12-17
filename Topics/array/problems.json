@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T03:29:38.257Z",
+  "updatedAt": "2026-12-17T03:29:56.691Z",
   "problems": [
     {
       "frontendId": "1",
@@ -663,7 +663,7 @@
           "filename": "0287-find-the-duplicate-number.cpp",
           "path": "0287-find-the-duplicate-number/0287-find-the-duplicate-number.cpp",
           "sha": "f1655e04d61782ef6329a4bc367ba768ae58244e",
-          "lastSyncedAt": "2026-12-17T03:06:23.378Z"
+          "lastSyncedAt": "2026-12-17T03:29:56.691Z"
         }
       ]
     },
