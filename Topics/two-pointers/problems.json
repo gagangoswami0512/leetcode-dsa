@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-17T03:23:48.353Z",
+  "updatedAt": "2026-12-17T03:28:59.447Z",
   "problems": [
     {
       "frontendId": "16",
@@ -423,7 +423,7 @@
           "filename": "0567-permutation-in-string.cpp",
           "path": "0567-permutation-in-string/0567-permutation-in-string.cpp",
           "sha": "89065becea1552311ceee43d61ecfa48d5b1be24",
-          "lastSyncedAt": "2026-12-17T03:05:24.507Z"
+          "lastSyncedAt": "2026-12-17T03:28:59.447Z"
         }
       ]
     },
