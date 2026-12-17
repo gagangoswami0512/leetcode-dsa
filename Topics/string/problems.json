@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T03:23:28.402Z",
+  "updatedAt": "2026-12-17T03:23:32.405Z",
   "problems": [
     {
       "frontendId": "3",
@@ -723,7 +723,7 @@
           "filename": "1832-check-if-the-sentence-is-pangram.cpp",
           "path": "1832-check-if-the-sentence-is-pangram/1832-check-if-the-sentence-is-pangram.cpp",
           "sha": "dafb5bc7793f18b4896da21f4b3bac910ebc781a",
-          "lastSyncedAt": "2026-12-16T19:41:12.041Z"
+          "lastSyncedAt": "2026-12-17T03:23:32.405Z"
         }
       ]
     },
