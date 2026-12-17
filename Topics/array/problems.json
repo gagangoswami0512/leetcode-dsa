@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T03:43:19.336Z",
+  "updatedAt": "2026-12-17T03:43:26.096Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1483,7 +1483,7 @@
           "filename": "2149-rearrange-array-elements-by-sign.cpp",
           "path": "2149-rearrange-array-elements-by-sign/2149-rearrange-array-elements-by-sign.cpp",
           "sha": "b1101409855c39d4edc381280b7f3461cf836b57",
-          "lastSyncedAt": "2026-12-17T03:19:25.312Z"
+          "lastSyncedAt": "2026-12-17T03:43:26.096Z"
         }
       ]
     },
