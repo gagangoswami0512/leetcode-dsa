@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-17T03:50:36.235Z",
+  "updatedAt": "2026-12-17T08:26:01.713Z",
   "problems": [
     {
       "frontendId": "1",
@@ -503,7 +503,7 @@
           "filename": "0567-permutation-in-string.cpp",
           "path": "0567-permutation-in-string/0567-permutation-in-string.cpp",
           "sha": "89065becea1552311ceee43d61ecfa48d5b1be24",
-          "lastSyncedAt": "2026-12-17T03:28:59.447Z"
+          "lastSyncedAt": "2026-12-17T08:26:01.713Z"
         }
       ]
     },
