@@ -5,7 +5,7 @@
     "name": "Tree",
     "tagId": "20"
   },
-  "updatedAt": "2026-12-17T03:20:34.865Z",
+  "updatedAt": "2026-12-17T03:20:51.558Z",
   "problems": [
     {
       "frontendId": "700",
@@ -23,7 +23,7 @@
           "filename": "0700-search-in-a-binary-search-tree.cpp",
           "path": "0700-search-in-a-binary-search-tree/0700-search-in-a-binary-search-tree.cpp",
           "sha": "5a9747783036f3c45cc7f74448357587562a494b",
-          "lastSyncedAt": "2026-12-16T19:39:02.497Z"
+          "lastSyncedAt": "2026-12-17T03:20:51.558Z"
         }
       ]
     },
