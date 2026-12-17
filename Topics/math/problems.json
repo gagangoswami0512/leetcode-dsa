@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-17T03:25:34.938Z",
+  "updatedAt": "2026-12-17T03:25:52.486Z",
   "problems": [
     {
       "frontendId": "7",
@@ -503,7 +503,7 @@
           "filename": "2535-difference-between-element-sum-and-digit-sum-of-an-array.cpp",
           "path": "2535-difference-between-element-sum-and-digit-sum-of-an-array/2535-difference-between-element-sum-and-digit-sum-of-an-array.cpp",
           "sha": "54f777edcc4216e3540e16a4fcde1373d5d5917b",
-          "lastSyncedAt": "2026-12-16T19:43:00.963Z"
+          "lastSyncedAt": "2026-12-17T03:25:52.486Z"
         }
       ]
     },
