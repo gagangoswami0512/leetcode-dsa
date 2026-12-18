@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-18T08:08:53.844Z",
+  "updatedAt": "2026-12-18T17:59:16.212Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1664,6 +1664,26 @@
           "path": "2965-find-missing-and-repeated-values/2965-find-missing-and-repeated-values.cpp",
           "sha": "647bff6422bfef1cb7db471f7cbbd85641d4e1f1",
           "lastSyncedAt": "2026-12-17T03:37:31.843Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3467",
+      "title": "Transform Array by Parity",
+      "slug": "transform-array-by-parity",
+      "problemName": "3467-transform-array-by-parity",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/transform-array-by-parity/",
+      "folderPath": "3467-transform-array-by-parity/",
+      "readmePath": "3467-transform-array-by-parity/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3467-transform-array-by-parity.cpp",
+          "path": "3467-transform-array-by-parity/3467-transform-array-by-parity.cpp",
+          "sha": "9f3c08d76d32fb0155eccc388961e352a75e285d",
+          "lastSyncedAt": "2026-12-18T17:59:16.212Z"
         }
       ]
     }
