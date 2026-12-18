@@ -6,7 +6,7 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 154 | 102 | 52 | 0 |
+| 155 | 103 | 52 | 0 |
 
 ## Activity
 
@@ -29,18 +29,18 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 | 2026-12-13 | 3 |
 | 2026-12-15 | 1 |
 | 2026-12-17 | 1 |
-| 2026-12-18 | 4 |
+| 2026-12-18 | 5 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 83 | 54% |
+| Array | 84 | 54% |
 | String | 45 | 29% |
 | Hash Table | 40 | 26% |
 | Math | 30 | 19% |
 | Two Pointers | 30 | 19% |
-| Sorting | 22 | 14% |
+| Sorting | 23 | 15% |
 | Binary Search | 17 | 11% |
 | Stack | 14 | 9% |
 | Linked List | 11 | 7% |
@@ -50,7 +50,7 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 83 |
+| [Array](Topics/array/) | 84 |
 | [Binary Search](Topics/binary-search/) | 17 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 2 |
 | [Binary Tree](Topics/binary-tree/) | 2 |
@@ -60,7 +60,7 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 | [Brainteaser](Topics/brainteaser/) | 1 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Bucket Sort](Topics/bucket-sort/) | 2 |
-| [Counting](Topics/counting/) | 9 |
+| [Counting](Topics/counting/) | 10 |
 | [Counting Sort](Topics/counting-sort/) | 1 |
 | [Design](Topics/design/) | 4 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 7 |
@@ -93,7 +93,7 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 | [Sieve Theory](Topics/sieve-theory/) | 1 |
 | [Simulation](Topics/simulation/) | 11 |
 | [Sliding Window](Topics/sliding-window/) | 10 |
-| [Sorting](Topics/sorting/) | 22 |
+| [Sorting](Topics/sorting/) | 23 |
 | [Stack](Topics/stack/) | 14 |
 | [String](Topics/string/) | 45 |
 | [Ternary Search](Topics/ternary-search/) | 1 |
