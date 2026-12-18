@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-18T15:31:12.324Z",
+  "updatedAt": "2026-12-18T15:58:02.315Z",
   "problems": [
     {
       "frontendId": "16",
@@ -84,6 +84,26 @@
           "path": "0027-remove-element/0027-remove-element.cpp",
           "sha": "9df53cbc42d42f6d3a4824607751c4b7aa647f5e",
           "lastSyncedAt": "2026-12-17T03:31:16.350Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "61",
+      "title": "Rotate List",
+      "slug": "rotate-list",
+      "problemName": "0061-rotate-list",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/rotate-list/",
+      "folderPath": "0061-rotate-list/",
+      "readmePath": "0061-rotate-list/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0061-rotate-list.cpp",
+          "path": "0061-rotate-list/0061-rotate-list.cpp",
+          "sha": "5107e1f27a0e3dc2fc7c6622208075a4c2be16b4",
+          "lastSyncedAt": "2026-12-18T15:58:02.315Z"
         }
       ]
     },
