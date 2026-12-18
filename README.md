@@ -6,7 +6,7 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 152 | 102 | 50 | 0 |
+| 153 | 102 | 51 | 0 |
 
 ## Activity
 
@@ -29,17 +29,17 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 | 2026-12-13 | 3 |
 | 2026-12-15 | 1 |
 | 2026-12-17 | 1 |
-| 2026-12-18 | 2 |
+| 2026-12-18 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 83 | 55% |
-| String | 45 | 30% |
+| Array | 83 | 54% |
+| String | 45 | 29% |
 | Hash Table | 40 | 26% |
 | Math | 30 | 20% |
-| Two Pointers | 28 | 18% |
+| Two Pointers | 29 | 19% |
 | Sorting | 22 | 14% |
 | Binary Search | 17 | 11% |
 | Stack | 14 | 9% |
@@ -74,7 +74,7 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 | [Hash Table](Topics/hash-table/) | 40 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 6 |
 | [K-D Tree](Topics/k-d-tree/) | 1 |
-| [Linked List](Topics/linked-list/) | 9 |
+| [Linked List](Topics/linked-list/) | 10 |
 | [Math](Topics/math/) | 30 |
 | [Matrix](Topics/matrix/) | 11 |
 | [Merge Sort](Topics/merge-sort/) | 1 |
@@ -99,7 +99,7 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 | [Ternary Search](Topics/ternary-search/) | 1 |
 | [Tree](Topics/tree/) | 2 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 28 |
+| [Two Pointers](Topics/two-pointers/) | 29 |
 | [Union-Find](Topics/union-find/) | 1 |
 | [Zero-Sum Game](Topics/zero-sum-game/) | 1 |
 <!---LeetHub Summary End-->
