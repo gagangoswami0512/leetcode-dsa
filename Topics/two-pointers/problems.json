@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-17T08:26:01.713Z",
+  "updatedAt": "2026-12-18T08:08:53.844Z",
   "problems": [
     {
       "frontendId": "16",
@@ -84,6 +84,26 @@
           "path": "0075-sort-colors/0075-sort-colors.cpp",
           "sha": "f00261949893ab3223d5cb7fe0418ed1b85aba05",
           "lastSyncedAt": "2026-12-17T03:40:39.123Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "88",
+      "title": "Merge Sorted Array",
+      "slug": "merge-sorted-array",
+      "problemName": "0088-merge-sorted-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/merge-sorted-array/",
+      "folderPath": "0088-merge-sorted-array/",
+      "readmePath": "0088-merge-sorted-array/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0088-merge-sorted-array.cpp",
+          "path": "0088-merge-sorted-array/0088-merge-sorted-array.cpp",
+          "sha": "be8e72b19faf1a761d5750346ba46e78389b3f37",
+          "lastSyncedAt": "2026-12-18T08:08:53.844Z"
         }
       ]
     },
