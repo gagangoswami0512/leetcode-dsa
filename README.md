@@ -6,17 +6,16 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 150 | 100 | 50 | 0 |
+| 151 | 101 | 50 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 4 days | 101 |
+| 2 days | 4 days | 102 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-04 | 1 |
 | 2026-11-09 | 1 |
 | 2026-11-12 | 1 |
 | 2026-11-14 | 1 |
@@ -30,17 +29,18 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 | 2026-12-13 | 3 |
 | 2026-12-15 | 1 |
 | 2026-12-17 | 1 |
+| 2026-12-18 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 82 | 55% |
+| Array | 83 | 55% |
 | String | 45 | 30% |
-| Hash Table | 40 | 27% |
+| Hash Table | 40 | 26% |
 | Math | 30 | 20% |
-| Two Pointers | 27 | 18% |
-| Sorting | 21 | 14% |
+| Two Pointers | 28 | 19% |
+| Sorting | 22 | 15% |
 | Binary Search | 17 | 11% |
 | Stack | 14 | 9% |
 | Matrix | 11 | 7% |
@@ -50,7 +50,7 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 82 |
+| [Array](Topics/array/) | 83 |
 | [Binary Search](Topics/binary-search/) | 17 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 2 |
 | [Binary Tree](Topics/binary-tree/) | 2 |
@@ -93,13 +93,13 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 | [Sieve Theory](Topics/sieve-theory/) | 1 |
 | [Simulation](Topics/simulation/) | 11 |
 | [Sliding Window](Topics/sliding-window/) | 10 |
-| [Sorting](Topics/sorting/) | 21 |
+| [Sorting](Topics/sorting/) | 22 |
 | [Stack](Topics/stack/) | 14 |
 | [String](Topics/string/) | 45 |
 | [Ternary Search](Topics/ternary-search/) | 1 |
 | [Tree](Topics/tree/) | 2 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 27 |
+| [Two Pointers](Topics/two-pointers/) | 28 |
 | [Union-Find](Topics/union-find/) | 1 |
 | [Zero-Sum Game](Topics/zero-sum-game/) | 1 |
 <!---LeetHub Summary End-->
