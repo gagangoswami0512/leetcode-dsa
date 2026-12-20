@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T08:26:01.713Z",
+  "updatedAt": "2026-12-20T09:57:35.154Z",
   "problems": [
     {
       "frontendId": "3",
@@ -383,7 +383,7 @@
           "filename": "0409-longest-palindrome.cpp",
           "path": "0409-longest-palindrome/0409-longest-palindrome.cpp",
           "sha": "858cf29bd8d489888115afaccc350ed00241a31e",
-          "lastSyncedAt": "2026-12-17T03:34:27.951Z"
+          "lastSyncedAt": "2026-12-20T09:57:35.154Z"
         }
       ]
     },
