@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-20T09:57:35.154Z",
+  "updatedAt": "2026-12-23T09:23:52.039Z",
   "problems": [
     {
       "frontendId": "1",
@@ -424,6 +424,26 @@
           "path": "0409-longest-palindrome/0409-longest-palindrome.cpp",
           "sha": "858cf29bd8d489888115afaccc350ed00241a31e",
           "lastSyncedAt": "2026-12-20T09:57:35.154Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "424",
+      "title": "Longest Repeating Character Replacement",
+      "slug": "longest-repeating-character-replacement",
+      "problemName": "0424-longest-repeating-character-replacement",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-repeating-character-replacement/",
+      "folderPath": "0424-longest-repeating-character-replacement/",
+      "readmePath": "0424-longest-repeating-character-replacement/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0424-longest-repeating-character-replacement.cpp",
+          "path": "0424-longest-repeating-character-replacement/0424-longest-repeating-character-replacement.cpp",
+          "sha": "d2f78802f809191695ea85e88c0bc82ff0b0603c",
+          "lastSyncedAt": "2026-12-23T09:23:52.039Z"
         }
       ]
     },
