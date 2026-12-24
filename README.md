@@ -6,17 +6,16 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 158 | 104 | 54 | 0 |
+| 159 | 104 | 55 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 3 days | 4 days | 105 |
+| 4 days | 4 days | 106 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-02 | 3 |
 | 2026-12-03 | 1 |
 | 2026-12-04 | 1 |
 | 2026-12-06 | 1 |
@@ -30,20 +29,21 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 | 2026-12-21 | 1 |
 | 2026-12-22 | 1 |
 | 2026-12-23 | 1 |
+| 2026-12-24 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 85 | 54% |
+| Array | 85 | 53% |
 | String | 47 | 30% |
 | Hash Table | 41 | 26% |
-| Two Pointers | 31 | 20% |
+| Two Pointers | 31 | 19% |
 | Math | 30 | 19% |
-| Sorting | 23 | 15% |
+| Sorting | 23 | 14% |
 | Binary Search | 17 | 11% |
 | Stack | 14 | 9% |
-| Linked List | 12 | 8% |
+| Linked List | 13 | 8% |
 | Matrix | 11 | 7% |
 
 ## Topics
@@ -74,7 +74,7 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 | [Hash Table](Topics/hash-table/) | 41 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 6 |
 | [K-D Tree](Topics/k-d-tree/) | 1 |
-| [Linked List](Topics/linked-list/) | 12 |
+| [Linked List](Topics/linked-list/) | 13 |
 | [Math](Topics/math/) | 30 |
 | [Matrix](Topics/matrix/) | 11 |
 | [Merge Sort](Topics/merge-sort/) | 1 |
@@ -89,7 +89,7 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 | [Queue](Topics/queue/) | 3 |
 | [Quickselect](Topics/quickselect/) | 3 |
 | [Quicksort](Topics/quicksort/) | 1 |
-| [Recursion](Topics/recursion/) | 7 |
+| [Recursion](Topics/recursion/) | 8 |
 | [Sieve Theory](Topics/sieve-theory/) | 1 |
 | [Simulation](Topics/simulation/) | 11 |
 | [Sliding Window](Topics/sliding-window/) | 11 |
