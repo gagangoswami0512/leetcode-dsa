@@ -6,17 +6,16 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 159 | 104 | 55 | 0 |
+| 160 | 104 | 56 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 4 days | 4 days | 106 |
+| 5 days | 5 days | 107 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-03 | 1 |
 | 2026-12-04 | 1 |
 | 2026-12-06 | 1 |
 | 2026-12-07 | 2 |
@@ -30,27 +29,28 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 | 2026-12-22 | 1 |
 | 2026-12-23 | 1 |
 | 2026-12-24 | 1 |
+| 2026-12-25 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 85 | 53% |
-| String | 47 | 30% |
-| Hash Table | 41 | 26% |
+| Array | 86 | 54% |
+| String | 47 | 29% |
+| Hash Table | 42 | 26% |
 | Two Pointers | 31 | 19% |
 | Math | 30 | 19% |
 | Sorting | 23 | 14% |
 | Binary Search | 17 | 11% |
 | Stack | 14 | 9% |
 | Linked List | 13 | 8% |
-| Matrix | 11 | 7% |
+| Sliding Window | 12 | 8% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 85 |
+| [Array](Topics/array/) | 86 |
 | [Binary Search](Topics/binary-search/) | 17 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 2 |
 | [Binary Tree](Topics/binary-tree/) | 2 |
@@ -71,7 +71,7 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 | [Geometry](Topics/geometry/) | 1 |
 | [Greedy](Topics/greedy/) | 2 |
 | [Hash Function](Topics/hash-function/) | 1 |
-| [Hash Table](Topics/hash-table/) | 41 |
+| [Hash Table](Topics/hash-table/) | 42 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 6 |
 | [K-D Tree](Topics/k-d-tree/) | 1 |
 | [Linked List](Topics/linked-list/) | 13 |
@@ -83,7 +83,7 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 | [Newton's Method](Topics/newtons-method/) | 1 |
 | [Number Theory](Topics/number-theory/) | 2 |
 | [Pigeonhole Principle](Topics/pigeonhole-principle/) | 1 |
-| [Prefix Sum](Topics/prefix-sum/) | 8 |
+| [Prefix Sum](Topics/prefix-sum/) | 9 |
 | [Primality Test](Topics/primality-test/) | 1 |
 | [Prime Number Sieve](Topics/prime-number-sieve/) | 1 |
 | [Queue](Topics/queue/) | 3 |
@@ -92,7 +92,7 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 | [Recursion](Topics/recursion/) | 8 |
 | [Sieve Theory](Topics/sieve-theory/) | 1 |
 | [Simulation](Topics/simulation/) | 11 |
-| [Sliding Window](Topics/sliding-window/) | 11 |
+| [Sliding Window](Topics/sliding-window/) | 12 |
 | [Sorting](Topics/sorting/) | 23 |
 | [Stack](Topics/stack/) | 14 |
 | [String](Topics/string/) | 47 |
