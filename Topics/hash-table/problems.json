@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-23T09:23:52.039Z",
+  "updatedAt": "2026-12-25T15:30:12.303Z",
   "problems": [
     {
       "frontendId": "1",
@@ -564,6 +564,26 @@
           "path": "0904-fruit-into-baskets/0904-fruit-into-baskets.cpp",
           "sha": "1daeb3701b6b59e600e20c5be31ca4d489c9158a",
           "lastSyncedAt": "2026-12-17T03:29:38.257Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "930",
+      "title": "Binary Subarrays With Sum",
+      "slug": "binary-subarrays-with-sum",
+      "problemName": "0930-binary-subarrays-with-sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/binary-subarrays-with-sum/",
+      "folderPath": "0930-binary-subarrays-with-sum/",
+      "readmePath": "0930-binary-subarrays-with-sum/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0930-binary-subarrays-with-sum.cpp",
+          "path": "0930-binary-subarrays-with-sum/0930-binary-subarrays-with-sum.cpp",
+          "sha": "270e4fbecc8be729c5314d0c196086561be2c879",
+          "lastSyncedAt": "2026-12-25T15:30:12.303Z"
         }
       ]
     },
