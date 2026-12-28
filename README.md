@@ -6,19 +6,16 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 160 | 104 | 56 | 0 |
+| 163 | 106 | 57 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 5 days | 5 days | 107 |
+| 8 days | 8 days | 110 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-04 | 1 |
-| 2026-12-06 | 1 |
-| 2026-12-07 | 2 |
 | 2026-12-10 | 4 |
 | 2026-12-12 | 2 |
 | 2026-12-13 | 3 |
@@ -30,27 +27,30 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 | 2026-12-23 | 1 |
 | 2026-12-24 | 1 |
 | 2026-12-25 | 1 |
+| 2026-12-26 | 1 |
+| 2026-12-27 | 1 |
+| 2026-12-28 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 86 | 54% |
-| String | 47 | 29% |
-| Hash Table | 42 | 26% |
+| Array | 87 | 53% |
+| String | 48 | 29% |
+| Hash Table | 43 | 26% |
+| Math | 31 | 19% |
 | Two Pointers | 31 | 19% |
-| Math | 30 | 19% |
-| Sorting | 23 | 14% |
-| Binary Search | 17 | 11% |
+| Sorting | 24 | 15% |
+| Binary Search | 17 | 10% |
+| Linked List | 14 | 9% |
 | Stack | 14 | 9% |
-| Linked List | 13 | 8% |
-| Sliding Window | 12 | 8% |
+| Simulation | 13 | 8% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 86 |
+| [Array](Topics/array/) | 87 |
 | [Binary Search](Topics/binary-search/) | 17 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 2 |
 | [Binary Tree](Topics/binary-tree/) | 2 |
@@ -71,11 +71,11 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 | [Geometry](Topics/geometry/) | 1 |
 | [Greedy](Topics/greedy/) | 2 |
 | [Hash Function](Topics/hash-function/) | 1 |
-| [Hash Table](Topics/hash-table/) | 42 |
+| [Hash Table](Topics/hash-table/) | 43 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 6 |
 | [K-D Tree](Topics/k-d-tree/) | 1 |
-| [Linked List](Topics/linked-list/) | 13 |
-| [Math](Topics/math/) | 30 |
+| [Linked List](Topics/linked-list/) | 14 |
+| [Math](Topics/math/) | 31 |
 | [Matrix](Topics/matrix/) | 11 |
 | [Merge Sort](Topics/merge-sort/) | 1 |
 | [Minimax](Topics/minimax-algorithm/) | 1 |
@@ -91,11 +91,11 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 | [Quicksort](Topics/quicksort/) | 1 |
 | [Recursion](Topics/recursion/) | 8 |
 | [Sieve Theory](Topics/sieve-theory/) | 1 |
-| [Simulation](Topics/simulation/) | 11 |
+| [Simulation](Topics/simulation/) | 13 |
 | [Sliding Window](Topics/sliding-window/) | 12 |
-| [Sorting](Topics/sorting/) | 23 |
+| [Sorting](Topics/sorting/) | 24 |
 | [Stack](Topics/stack/) | 14 |
-| [String](Topics/string/) | 47 |
+| [String](Topics/string/) | 48 |
 | [Ternary Search](Topics/ternary-search/) | 1 |
 | [Tree](Topics/tree/) | 2 |
 | [Trie](Topics/trie/) | 1 |
