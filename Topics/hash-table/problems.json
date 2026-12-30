@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-26T06:54:50.879Z",
+  "updatedAt": "2026-12-30T10:51:45.149Z",
   "problems": [
     {
       "frontendId": "1",
@@ -724,6 +724,26 @@
           "path": "1832-check-if-the-sentence-is-pangram/1832-check-if-the-sentence-is-pangram.cpp",
           "sha": "dafb5bc7793f18b4896da21f4b3bac910ebc781a",
           "lastSyncedAt": "2026-12-17T03:48:08.760Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2053",
+      "title": "Kth Distinct String in an Array",
+      "slug": "kth-distinct-string-in-an-array",
+      "problemName": "2053-kth-distinct-string-in-an-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/kth-distinct-string-in-an-array/",
+      "folderPath": "2053-kth-distinct-string-in-an-array/",
+      "readmePath": "2053-kth-distinct-string-in-an-array/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2053-kth-distinct-string-in-an-array.cpp",
+          "path": "2053-kth-distinct-string-in-an-array/2053-kth-distinct-string-in-an-array.cpp",
+          "sha": "8fe1871e7a528dc43578ec0e4c70febcb9255df5",
+          "lastSyncedAt": "2026-12-30T10:51:45.149Z"
         }
       ]
     },
