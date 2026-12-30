@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-30T10:51:45.149Z",
+  "updatedAt": "2026-12-30T11:03:12.528Z",
   "problems": [
     {
       "frontendId": "1",
@@ -744,6 +744,26 @@
           "path": "2053-kth-distinct-string-in-an-array/2053-kth-distinct-string-in-an-array.cpp",
           "sha": "8fe1871e7a528dc43578ec0e4c70febcb9255df5",
           "lastSyncedAt": "2026-12-30T10:51:45.149Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2085",
+      "title": "Count Common Words With One Occurrence",
+      "slug": "count-common-words-with-one-occurrence",
+      "problemName": "2085-count-common-words-with-one-occurrence",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-common-words-with-one-occurrence/",
+      "folderPath": "2085-count-common-words-with-one-occurrence/",
+      "readmePath": "2085-count-common-words-with-one-occurrence/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2085-count-common-words-with-one-occurrence.cpp",
+          "path": "2085-count-common-words-with-one-occurrence/2085-count-common-words-with-one-occurrence.cpp",
+          "sha": "7e70720cb5563908825c54b83b22c09c4079605c",
+          "lastSyncedAt": "2026-12-30T11:03:12.528Z"
         }
       ]
     },
