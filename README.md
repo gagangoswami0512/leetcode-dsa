@@ -6,7 +6,7 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 165 | 107 | 58 | 0 |
+| 166 | 108 | 58 | 0 |
 
 ## Activity
 
@@ -29,18 +29,18 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 | 2026-12-27 | 1 |
 | 2026-12-28 | 1 |
 | 2026-12-29 | 1 |
-| 2026-12-30 | 1 |
+| 2026-12-30 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 89 | 54% |
-| String | 49 | 30% |
-| Hash Table | 45 | 27% |
+| Array | 90 | 54% |
+| String | 50 | 30% |
+| Hash Table | 46 | 28% |
 | Math | 31 | 19% |
 | Two Pointers | 31 | 19% |
-| Sorting | 24 | 15% |
+| Sorting | 24 | 14% |
 | Binary Search | 18 | 11% |
 | Linked List | 14 | 8% |
 | Stack | 14 | 8% |
@@ -50,7 +50,7 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 88 |
+| [Array](Topics/array/) | 89 |
 | [Binary Search](Topics/binary-search/) | 17 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 2 |
 | [Binary Tree](Topics/binary-tree/) | 2 |
@@ -60,7 +60,7 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 | [Brainteaser](Topics/brainteaser/) | 1 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Bucket Sort](Topics/bucket-sort/) | 2 |
-| [Counting](Topics/counting/) | 11 |
+| [Counting](Topics/counting/) | 12 |
 | [Counting Sort](Topics/counting-sort/) | 1 |
 | [Design](Topics/design/) | 4 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 7 |
@@ -71,7 +71,7 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 | [Geometry](Topics/geometry/) | 1 |
 | [Greedy](Topics/greedy/) | 2 |
 | [Hash Function](Topics/hash-function/) | 1 |
-| [Hash Table](Topics/hash-table/) | 44 |
+| [Hash Table](Topics/hash-table/) | 45 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 6 |
 | [K-D Tree](Topics/k-d-tree/) | 1 |
 | [Linked List](Topics/linked-list/) | 14 |
@@ -95,7 +95,7 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 | [Sliding Window](Topics/sliding-window/) | 12 |
 | [Sorting](Topics/sorting/) | 24 |
 | [Stack](Topics/stack/) | 14 |
-| [String](Topics/string/) | 49 |
+| [String](Topics/string/) | 50 |
 | [Ternary Search](Topics/ternary-search/) | 1 |
 | [Tree](Topics/tree/) | 2 |
 | [Trie](Topics/trie/) | 1 |
