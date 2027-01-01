@@ -6,18 +6,16 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 166 | 108 | 58 | 0 |
+| 168 | 110 | 58 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 10 days | 10 days | 112 |
+| 12 days | 12 days | 114 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-13 | 3 |
-| 2026-12-15 | 1 |
 | 2026-12-17 | 1 |
 | 2026-12-18 | 5 |
 | 2026-12-21 | 1 |
@@ -30,6 +28,8 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 | 2026-12-28 | 1 |
 | 2026-12-29 | 1 |
 | 2026-12-30 | 2 |
+| 2026-12-31 | 1 |
+| 2027-01-01 | 1 |
 
 ## Top Tags
 
@@ -37,11 +37,11 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 | --- | ---: | ---: |
 | Array | 90 | 54% |
 | String | 50 | 30% |
-| Hash Table | 46 | 28% |
-| Math | 31 | 19% |
-| Two Pointers | 31 | 19% |
+| Hash Table | 46 | 27% |
+| Math | 31 | 18% |
+| Two Pointers | 31 | 18% |
 | Sorting | 24 | 14% |
-| Binary Search | 18 | 11% |
+| Binary Search | 19 | 11% |
 | Linked List | 14 | 8% |
 | Stack | 14 | 8% |
 | Simulation | 13 | 8% |
@@ -51,7 +51,7 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 | Topic | Problems |
 | --- | ---: |
 | [Array](Topics/array/) | 89 |
-| [Binary Search](Topics/binary-search/) | 17 |
+| [Binary Search](Topics/binary-search/) | 18 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 2 |
 | [Binary Tree](Topics/binary-tree/) | 2 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 7 |
@@ -69,10 +69,12 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 4 |
 | [Game Theory](Topics/game-theory/) | 1 |
 | [Geometry](Topics/geometry/) | 1 |
+| [Graph Theory](Topics/graph/) | 1 |
 | [Greedy](Topics/greedy/) | 2 |
 | [Hash Function](Topics/hash-function/) | 1 |
 | [Hash Table](Topics/hash-table/) | 45 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 6 |
+| [Interactive](Topics/interactive/) | 1 |
 | [K-D Tree](Topics/k-d-tree/) | 1 |
 | [Linked List](Topics/linked-list/) | 14 |
 | [Math](Topics/math/) | 31 |
