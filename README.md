@@ -6,17 +6,16 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 168 | 110 | 58 | 0 |
+| 169 | 111 | 58 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 12 days | 12 days | 114 |
+| 13 days | 13 days | 115 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-17 | 1 |
 | 2026-12-18 | 5 |
 | 2026-12-21 | 1 |
 | 2026-12-22 | 1 |
@@ -30,18 +29,19 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 | 2026-12-30 | 2 |
 | 2026-12-31 | 1 |
 | 2027-01-01 | 1 |
+| 2027-01-02 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 90 | 54% |
+| Array | 90 | 53% |
 | String | 50 | 30% |
 | Hash Table | 46 | 27% |
 | Math | 31 | 18% |
 | Two Pointers | 31 | 18% |
 | Sorting | 24 | 14% |
-| Binary Search | 19 | 11% |
+| Binary Search | 20 | 12% |
 | Linked List | 14 | 8% |
 | Stack | 14 | 8% |
 | Simulation | 13 | 8% |
@@ -51,7 +51,7 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 | Topic | Problems |
 | --- | ---: |
 | [Array](Topics/array/) | 89 |
-| [Binary Search](Topics/binary-search/) | 18 |
+| [Binary Search](Topics/binary-search/) | 19 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 2 |
 | [Binary Tree](Topics/binary-tree/) | 2 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 7 |
@@ -74,7 +74,7 @@ I use LeetHub-Neo to automatically sync my solved problems to this repository. I
 | [Hash Function](Topics/hash-function/) | 1 |
 | [Hash Table](Topics/hash-table/) | 45 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 6 |
-| [Interactive](Topics/interactive/) | 1 |
+| [Interactive](Topics/interactive/) | 2 |
 | [K-D Tree](Topics/k-d-tree/) | 1 |
 | [Linked List](Topics/linked-list/) | 14 |
 | [Math](Topics/math/) | 31 |
